@@ -50,6 +50,11 @@ Thumbs.db
 # Scraper data (large images, raw HTML)
 scraper-data/
 
+# Archive files
+*.zip
+filesv2/
+COMPLETE_README.md
+
 # Vercel
 .vercel
 
