@@ -1,0 +1,141 @@
+{
+  "same_island": {
+    "santa-cruz": [
+      "bartolome-island",
+      "north-seymour-island",
+      "isabela-island",
+      "tour-180-santa-cruz",
+      "pinzon-island",
+      "santa-fe-island",
+      "bay-tour-santa-cruz",
+      "el-chato-reserve",
+      "south-plaza-island",
+      "diving-gordon-rocks",
+      "diving-beginners",
+      "diving-north-seymour"
+    ],
+    "isabela": [
+      "los-tuneles-isabela",
+      "sierra-negra-volcano",
+      "sierra-negra-sulfur-mines",
+      "kayak-tintoreras"
+    ],
+    "san-cristobal": [
+      "360-san-cristobal",
+      "kicker-rock",
+      "el-junco-lagoon",
+      "espanola-island",
+      "lobos-island",
+      "punta-pitt",
+      "diving-kicker-rock"
+    ],
+    "floreana": [
+      "cormorant-point-floreana",
+      "floreana-island"
+    ]
+  },
+  "similar_activities": {
+    "snorkeling_focused": [
+      "tour-180-santa-cruz",
+      "cormorant-point-floreana",
+      "pinzon-island",
+      "santa-fe-island",
+      "kicker-rock",
+      "360-san-cristobal",
+      "los-tuneles-isabela"
+    ],
+    "hiking_focused": [
+      "north-seymour-island",
+      "south-plaza-island",
+      "sierra-negra-volcano",
+      "sierra-negra-sulfur-mines",
+      "espanola-island",
+      "punta-pitt",
+      "el-chato-reserve",
+      "el-junco-lagoon"
+    ],
+    "mixed_activities": [
+      "bartolome-island",
+      "isabela-island",
+      "floreana-island",
+      "bay-tour-santa-cruz",
+      "lobos-island"
+    ],
+    "kayaking": [
+      "kayak-tintoreras"
+    ],
+    "budget_friendly": [
+      "bay-tour-santa-cruz",
+      "kayak-tintoreras",
+      "sierra-negra-volcano"
+    ],
+    "diving": [
+      "diving-gordon-rocks",
+      "diving-beginners",
+      "diving-north-seymour",
+      "diving-kicker-rock"
+    ]
+  },
+  "price_range": {
+    "budget_under_100": [
+      "bay-tour-santa-cruz",
+      "kayak-tintoreras",
+      "sierra-negra-volcano"
+    ],
+    "mid_range_100_200": [
+      "sierra-negra-sulfur-mines",
+      "el-chato-reserve",
+      "santa-fe-island",
+      "pinzon-island",
+      "el-junco-lagoon",
+      "kicker-rock",
+      "lobos-island",
+      "los-tuneles-isabela",
+      "360-san-cristobal"
+    ],
+    "premium_200_plus": [
+      "bartolome-island",
+      "north-seymour-island",
+      "isabela-island",
+      "tour-180-santa-cruz",
+      "cormorant-point-floreana",
+      "floreana-island",
+      "south-plaza-island",
+      "punta-pitt",
+      "espanola-island",
+      "diving-gordon-rocks",
+      "diving-beginners",
+      "diving-north-seymour",
+      "diving-kicker-rock"
+    ]
+  },
+  "difficulty": {
+    "easy": [
+      "bay-tour-santa-cruz",
+      "kayak-tintoreras",
+      "el-chato-reserve",
+      "pinzon-island",
+      "santa-fe-island",
+      "los-tuneles-isabela",
+      "el-junco-lagoon"
+    ],
+    "moderate": [
+      "bartolome-island",
+      "north-seymour-island",
+      "isabela-island",
+      "tour-180-santa-cruz",
+      "cormorant-point-floreana",
+      "floreana-island",
+      "south-plaza-island",
+      "360-san-cristobal",
+      "kicker-rock",
+      "espanola-island",
+      "lobos-island"
+    ],
+    "hard": [
+      "sierra-negra-volcano",
+      "sierra-negra-sulfur-mines",
+      "punta-pitt"
+    ]
+  }
+}

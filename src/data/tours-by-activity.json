@@ -1,0 +1,289 @@
+{
+  "hiking": [
+    {
+      "id": "bartolome-island",
+      "title": "Bartolomé Island Tour",
+      "price": 245,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "north-seymour-island",
+      "title": "North Seymour Island Tour",
+      "price": 230,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 90,
+        "snorkeling": 10,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "isabela-island",
+      "title": "Isabela Island Day Tour",
+      "price": 215,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "floreana-island",
+      "title": "Floreana Island Tour",
+      "price": 215,
+      "island": "Floreana",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "el-chato-reserve",
+      "title": "El Chato Reserve Highland Tour",
+      "price": 143,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 100,
+        "snorkeling": 0,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "south-plaza-island",
+      "title": "South Plaza Island Tour",
+      "price": 230,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 90,
+        "snorkeling": 10,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "sierra-negra-volcano",
+      "title": "Sierra Negra Volcano Tour",
+      "price": 77,
+      "island": "Isabela",
+      "activities": {
+        "hiking": 100,
+        "snorkeling": 0,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "sierra-negra-sulfur-mines",
+      "title": "Sierra Negra Volcano Sulfur Mines Tour",
+      "price": 110,
+      "island": "Isabela",
+      "activities": {
+        "hiking": 100,
+        "snorkeling": 0,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "el-junco-lagoon",
+      "title": "El Junco Lagoon Highland Tour",
+      "price": 149,
+      "island": "San Cristóbal",
+      "activities": {
+        "hiking": 90,
+        "snorkeling": 0,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "espanola-island",
+      "title": "Española Island Tour",
+      "price": 320,
+      "island": "San Cristóbal",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "lobos-island",
+      "title": "Lobos Island Tour",
+      "price": 173,
+      "island": "San Cristóbal",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "punta-pitt",
+      "title": "Punta Pitt Tour",
+      "price": 275,
+      "island": "San Cristóbal",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      }
+    }
+  ],
+  "snorkeling": [
+    {
+      "id": "tour-180-santa-cruz",
+      "title": "Tour 180° Santa Cruz Island",
+      "price": 215,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 10,
+        "snorkeling": 90,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "cormorant-point-floreana",
+      "title": "Cormorant Point & Enderby Islet Tour",
+      "price": 215,
+      "island": "Floreana",
+      "activities": {
+        "hiking": 20,
+        "snorkeling": 80,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "pinzon-island",
+      "title": "Pinzón Island Tour",
+      "price": 155,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 5,
+        "snorkeling": 95,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "santa-fe-island",
+      "title": "Santa Fe Island Tour",
+      "price": 145,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 10,
+        "snorkeling": 90,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "los-tuneles-isabela",
+      "title": "Los Túneles Cabo Rosa Tour",
+      "price": 187,
+      "island": "Isabela",
+      "activities": {
+        "hiking": 20,
+        "snorkeling": 80,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "360-san-cristobal",
+      "title": "Tour 360° San Cristóbal",
+      "price": 190,
+      "island": "San Cristóbal",
+      "activities": {
+        "hiking": 10,
+        "snorkeling": 90,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "kicker-rock",
+      "title": "Kicker Rock (León Dormido) Tour",
+      "price": 160,
+      "island": "San Cristóbal",
+      "activities": {
+        "hiking": 20,
+        "snorkeling": 80,
+        "kayaking": 0
+      }
+    }
+  ],
+  "kayaking": [
+    {
+      "id": "kayak-tintoreras",
+      "title": "Kayak Tour Tintoreras Islet",
+      "price": 75,
+      "island": "Isabela",
+      "activities": {
+        "hiking": 0,
+        "snorkeling": 0,
+        "kayaking": 100
+      }
+    }
+  ],
+  "mixed": [
+    {
+      "id": "bay-tour-santa-cruz",
+      "title": "Bay Tour Santa Cruz Island",
+      "price": 72,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 50,
+        "snorkeling": 50,
+        "kayaking": 0
+      }
+    },
+    {
+      "id": "diving-gordon-rocks",
+      "title": "Diving Tour — Gordon Rocks",
+      "price": 285,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 0,
+        "snorkeling": 0,
+        "kayaking": 0,
+        "diving": 100
+      }
+    },
+    {
+      "id": "diving-beginners",
+      "title": "Diving Tour for Beginners",
+      "price": 295,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 0,
+        "snorkeling": 0,
+        "kayaking": 0,
+        "diving": 100
+      }
+    },
+    {
+      "id": "diving-north-seymour",
+      "title": "Diving Tour — North Seymour Channel",
+      "price": 285,
+      "island": "Santa Cruz",
+      "activities": {
+        "hiking": 0,
+        "snorkeling": 0,
+        "kayaking": 0,
+        "diving": 100
+      }
+    },
+    {
+      "id": "diving-kicker-rock",
+      "title": "Diving Tour — Kicker Rock",
+      "price": 285,
+      "island": "San Cristóbal",
+      "activities": {
+        "hiking": 0,
+        "snorkeling": 0,
+        "kayaking": 0,
+        "diving": 100
+      }
+    }
+  ]
+}

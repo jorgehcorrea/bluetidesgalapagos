@@ -1,0 +1,71 @@
+{
+  "tourId": "pinzon-island",
+  "images": [
+    {
+      "id": "pinzon-island-main",
+      "source_url": "https://www.daytoursgalapagos.com/pinzon-pictures/white-tip-shark-4.jpg",
+      "local_path": "scraper-data/images/tours/pinzon-island/main.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "main.jpg",
+        "webp_small": "main-small.webp (400px)",
+        "webp_full": "main.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "pinzon-island-secondary-1",
+      "source_url": "https://www.daytoursgalapagos.com/pinzon-pictures/snorkeling-with-sea-lion-4.jpg",
+      "local_path": "scraper-data/images/tours/pinzon-island/secondary-1.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-1.jpg",
+        "webp_small": "secondary-1-small.webp (400px)",
+        "webp_full": "secondary-1.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "pinzon-island-secondary-2",
+      "source_url": "https://www.daytoursgalapagos.com/pinzon-pictures/sea-turtle-galapagos-4.jpg",
+      "local_path": "scraper-data/images/tours/pinzon-island/secondary-2.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-2.jpg",
+        "webp_small": "secondary-2-small.webp (400px)",
+        "webp_full": "secondary-2.webp"
+      },
+      "original_width": 414,
+      "original_height": 400
+    },
+    {
+      "id": "pinzon-island-secondary-3",
+      "source_url": "https://www.daytoursgalapagos.com/pinzon-pictures/pinzon-island-4.jpg",
+      "local_path": "scraper-data/images/tours/pinzon-island/secondary-3.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-3.jpg",
+        "webp_small": "secondary-3-small.webp (400px)",
+        "webp_full": "secondary-3.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "pinzon-island-secondary-4",
+      "source_url": "https://www.daytoursgalapagos.com/pinzon-pictures/fishes-1.jpg",
+      "local_path": "scraper-data/images/tours/pinzon-island/secondary-4.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-4.jpg",
+        "webp_small": "secondary-4-small.webp (400px)",
+        "webp_medium": "secondary-4-medium.webp (800px)",
+        "webp_full": "secondary-4.webp"
+      },
+      "original_width": 960,
+      "original_height": 750
+    }
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "tours": [
+    {
+      "id": "bartolome-island",
+      "title": "Bartolomé Island Tour",
+      "island": "Santa Cruz",
+      "price": 245,
+      "duration": "Full Day",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20
+      },
+      "description": "Get to know the magnificent landscapes offered by Bartolomé island and its iconic Pinnacle. Enjoy snorkeling with colorful fish, sharks and penguins.",
+      "highlights": [
+        "Iconic Pinnacle viewpoint",
+        "Snorkeling with penguins",
+        "Unique volcanic formations",
+        "Diverse marine life"
+      ],
+      "image_placeholder": "bartolome-island.jpg",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "north-seymour-island",
+      "title": "North Seymour Island Tour",
+      "island": "Santa Cruz",
+      "price": 230,
+      "duration": "Full Day",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20
+      },
+      "description": "Seymour Island is home to birds such as male red-chested frigates, blue-footed boobies, and yellow land iguanas.",
+      "highlights": [
+        "Red-footed frigates",
+        "Blue-footed boobies",
+        "Yellow land iguanas",
+        "Coastal trails"
+      ],
+      "image_placeholder": "north-seymour-island.jpg",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "isabela-island",
+      "title": "Tour to Isabela Island",
+      "island": "Isabela",
+      "price": 215,
+      "duration": "Full Day",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20
+      },
+      "description": "Visit the giant tortoise breeding center, wetlands, flamingo pool, penguins, and Tintoreras Islet.",
+      "highlights": [
+        "Giant tortoise breeding center",
+        "Flamingo pool",
+        "Tintoreras Islet",
+        "Penguins and sea lions"
+      ],
+      "image_placeholder": "isabela-island.jpg",
+      "difficulty": "easy"
+    },
+    {
+      "id": "180-santa-cruz",
+      "title": "Tour 180° from Santa Cruz Island",
+      "island": "Santa Cruz",
+      "price": 215,
+      "duration": "Full Day",
+      "activities": {
+        "snorkeling": 90,
+        "hiking": 10
+      },
+      "description": "In this 180° tour you will visit Santa Cruz, Pinzon and Daphne islands, snorkel and see starfish, sea lions, whitetip reef sharks and sea birds.",
+      "highlights": [
+        "Pinzon Island",
+        "Daphne Island",
+        "Starfish and sea lions",
+        "Whitetip reef sharks"
+      ],
+      "image_placeholder": "180-santa-cruz.jpg",
+      "difficulty": "easy"
+    },
+    {
+      "id": "cormorant-point",
+      "title": "Tour to Cormorant Point in Floreana Island",
+      "island": "Floreana",
+      "price": 215,
+      "duration": "Full Day",
+      "activities": {
+        "snorkeling": 80,
+        "hiking": 20
+      },
+      "description": "On this tour, you will visit Cormorant Point to observe the majestic flamingos, as well as snorkel at Enderby Islet with sea turtles, sea lions and starfish.",
+      "highlights": [
+        "Pink flamingos",
+        "Enderby Islet",
+        "Sea turtles",
+        "Sea lions"
+      ],
+      "image_placeholder": "cormorant-point.jpg",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "pinzon-island",
+      "title": "Tour to Pinzon Island",
+      "island": "Santa Cruz",
+      "price": 155,
+      "duration": "Full Day",
+      "activities": {
+        "snorkeling": 95,
+        "hiking": 5
+      },
+      "description": "Here you can enjoy snorkeling with sea turtles, Galapagos sharks, white tip sharks, sea lions and more.",
+      "highlights": [
+        "Sea turtles",
+        "Galapagos sharks",
+        "White tip sharks",
+        "Abundant marine life"
+      ],
+      "image_placeholder": "pinzon-island.jpg",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "santa-fe-island",
+      "title": "Tour to Santa Fe Island",
+      "island": "Santa Cruz",
+      "price": 145,
+      "duration": "Full Day",
+      "activities": {
+        "snorkeling": 80,
+        "hiking": 20
+      },
+      "description": "Here you can play and snorkel with sea lions because the island has one of the largest sea lion colonies. In addition you can see fish and sea turtles.",
+      "highlights": [
+        "Large sea lion colonies",
+        "Sea lion interaction",
+        "Sea turtles",
+        "Tropical fish"
+      ],
+      "image_placeholder": "santa-fe-island.jpg",
+      "difficulty": "easy"
+    },
+    {
+      "id": "floreana-island",
+      "title": "Tour to Floreana Island",
+      "island": "Floreana",
+      "price": 215,
+      "duration": "Full Day",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20
+      },
+      "description": "Learn about the history of the first settlers of the Galapagos Islands, pirates, colorful iguanas, and beautiful landscapes.",
+      "highlights": [
+        "Historical sites",
+        "Colorful iguanas",
+        "Pirate history",
+        "Scenic viewpoints"
+      ],
+      "image_placeholder": "floreana-island.jpg",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "bay-tour-santa-cruz",
+      "title": "Bay Tour on Santa Cruz Island",
+      "island": "Santa Cruz",
+      "price": 72,
+      "duration": "Half Day",
+      "activities": {
+        "hiking": 50,
+        "snorkeling": 50
+      },
+      "description": "Visit the area around Santa Cruz Island, discover La Lobería, the Canal de Tiburones, the Canal del Amor, the Playa de los Perros and las Grietas.",
+      "highlights": [
+        "Las Grietas",
+        "Canal del Amor",
+        "Playa de los Perros",
+        "Local wildlife"
+      ],
+      "image_placeholder": "bay-tour-santa-cruz.jpg",
+      "difficulty": "easy"
+    },
+    {
+      "id": "el-chato-reserve",
+      "title": "El Chato Reserve Highland tour",
+      "island": "Santa Cruz",
+      "price": 143,
+      "duration": "Full Day",
+      "activities": {
+        "hiking": 100,
+        "snorkeling": 0
+      },
+      "description": "El Chato Reserve is located in the highland of Santa Cruz Island, in this highland tour you can admire the giant galapagos tortoises and the lava tunnels.",
+      "highlights": [
+        "Giant tortoises",
+        "Lava tunnels",
+        "Highland ecosystem",
+        "Native vegetation"
+      ],
+      "image_placeholder": "el-chato-reserve.jpg",
+      "difficulty": "easy"
+    },
+    {
+      "id": "south-plaza-island",
+      "title": "Tour to Plaza Sur island",
+      "island": "Santa Cruz",
+      "price": 230,
+      "duration": "Full Day",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20
+      },
+      "description": "Admire the beautiful landscape that this island offers, also meet the unique and amazing hybrid iguanas exist in the Galapagos Islands.",
+      "highlights": [
+        "Hybrid iguanas",
+        "Scenic cliffs",
+        "Sea lion colonies",
+        "Seabirds"
+      ],
+      "image_placeholder": "south-plaza-island.jpg",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "los-tuneles-isabela",
+      "title": "Tour to Los Tuneles, Cabo Rosa",
+      "island": "Isabela",
+      "price": 187,
+      "duration": "Full Day",
+      "activities": {
+        "snorkeling": 80,
+        "hiking": 20
+      },
+      "description": "The volcanic Lava Tunnels is an unforgettable experience. You will be able to see seahorses, penguins, sea turtles, and birds.",
+      "highlights": [
+        "Volcanic lava tunnels",
+        "Seahorses",
+        "Penguins",
+        "Sea turtles"
+      ],
+      "image_placeholder": "los-tuneles-isabela.jpg",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "sierra-negra-volcano",
+      "title": "Sierra Negra Volcano Tour",
+      "island": "Isabela",
+      "price": 77,
+      "duration": "Full Day",
+      "activities": {
+        "hiking": 100,
+        "snorkeling": 0
+      },
+      "description": "Get to know the largest active volcano in the Galapagos Islands. Walk on volcanic lava in one of the best places for trekking in South America.",
+      "highlights": [
+        "Active volcano",
+        "Volcanic lava fields",
+        "Panoramic views",
+        "Unique geology"
+      ],
+      "image_placeholder": "sierra-negra-volcano.jpg",
+      "difficulty": "hard"
+    },
+    {
+      "id": "sierra-negra-sulfur-mines",
+      "title": "Sierra Negra Volcano Sulfur Mines Tour",
+      "island": "Isabela",
+      "price": 110,
+      "duration": "Full Day",
+      "activities": {
+        "hiking": 100,
+        "snorkeling": 0
+      },
+      "description": "Visit the Sierra Negra volcano and admire the sulfur mines.",
+      "highlights": [
+        "Sulfur mines",
+        "Volcanic landscape",
+        "Geothermal features",
+        "Hiking trails"
+      ],
+      "image_placeholder": "sierra-negra-sulfur.jpg",
+      "difficulty": "hard"
+    },
+    {
+      "id": "kayak-tintoreras",
+      "title": "Kayak tour Islote Tintoreras Isabela",
+      "island": "Isabela",
+      "price": 75,
+      "duration": "Half Day",
+      "activities": {
+        "kayaking": 100,
+        "snorkeling": 0
+      },
+      "description": "Tour the area around the Tintoreras islet in a kayak or paddleboard; you can see sea lions, blue sharks, turtles, and fish.",
+      "highlights": [
+        "Sea lions",
+        "Blue sharks",
+        "Sea turtles",
+        "Fish species"
+      ],
+      "image_placeholder": "kayak-tintoreras.jpg",
+      "difficulty": "easy"
+    },
+    {
+      "id": "360-cristobal",
+      "title": "Tour 360º of San Cristobal",
+      "island": "San Cristóbal",
+      "price": 190,
+      "duration": "Full Day",
+      "activities": {
+        "snorkeling": 90,
+        "hiking": 10
+      },
+      "description": "Get to know all of San Cristóbal Island. You will visit Cerro Brujo, Kicker Rock, beaches, and you can try your hand at experiential fishing.",
+      "highlights": [
+        "Cerro Brujo",
+        "Kicker Rock",
+        "Experiential fishing",
+        "Diverse landscapes"
+      ],
+      "image_placeholder": "360-cristobal.jpg",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "kicker-rock",
+      "title": "Tour to Kicker Rock",
+      "island": "San Cristóbal",
+      "price": 160,
+      "duration": "Full Day",
+      "activities": {
+        "snorkeling": 80,
+        "hiking": 20
+      },
+      "description": "Kicker Rock is known for having one of the best places for snorkeling, you can see Galapagos sharks, Hammerhead sharks, rays, sea lions, and do some birdwatching.",
+      "highlights": [
+        "Galapagos sharks",
+        "Hammerhead sharks",
+        "Rays",
+        "Birdwatching"
+      ],
+      "image_placeholder": "kicker-rock.jpg",
+      "difficulty": "hard"
+    },
+    {
+      "id": "el-junco-lagoon",
+      "title": "Tour to El Junco lagoon",
+      "island": "San Cristóbal",
+      "price": 149,
+      "duration": "Full Day",
+      "activities": {
+        "hiking": 100,
+        "snorkeling": 0
+      },
+      "description": "Visit the highlands of San Cristóbal Island and the beautiful El Junco lagoon, Giant Tortoise Breeding Center and Puerto Chino beach.",
+      "highlights": [
+        "El Junco lagoon",
+        "Giant tortoise center",
+        "Puerto Chino beach",
+        "Highland ecosystem"
+      ],
+      "image_placeholder": "el-junco-lagoon.jpg",
+      "difficulty": "moderate"
+    },
+    {
+      "id": "espanola-island",
+      "title": "Tour to Española Island",
+      "island": "San Cristóbal",
+      "price": 320,
+      "duration": "Full Day",
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20
+      },
+      "description": "Visit Punta Suarez, home to wavy albatrosses, blue footed boobies, hawks, mockingbirds, and snorkel off the beautiful Garden Bay Beach.",
+      "highlights": [
+        "Waved albatrosses",
+        "Blue-footed boobies",
+        "Garden Bay Beach",
+        "Endemic species"
+      ],
+      "image_placeholder": "espanola-island.jpg",
+      "difficulty": "hard"
+    }
+  ],
+  "islands": [
+    {
+      "id": "santa-cruz",
+      "name": "Santa Cruz Island",
+      "description": "Being in the middle of the Galapagos map, Santa Cruz island provides easy access to several islands such as Bartolome, North Seymour, Daphne, Isabela, Floreana, Santa Fe, and more.",
+      "access": "Main hub for Galápagos tours",
+      "tours_count": 10
+    },
+    {
+      "id": "isabela",
+      "name": "Isabela Island",
+      "description": "This island is located 2 hours away by ferry from Santa Cruz Island. From here you can do activities such as the excursion to the Sierra Negra volcano, Sulfur mines, kayak and snorkeling in the Tunnels.",
+      "access": "2 hours by ferry from Santa Cruz",
+      "tours_count": 4
+    },
+    {
+      "id": "san-cristobal",
+      "name": "San Cristóbal Island",
+      "description": "Take a plane or a two hour ferry ride from Santa Cruz island to the beautiful San Cristóbal island. From here you can easily access Kicker Rock, Espanola island, Lobos island, Punta Pitt, and more.",
+      "access": "2 hours by ferry or 1 hour by flight from Santa Cruz",
+      "tours_count": 5
+    },
+    {
+      "id": "floreana",
+      "name": "Floreana Island",
+      "description": "A historic island home to flamingos and the remains of early human settlement.",
+      "access": "Full day excursion from Santa Cruz",
+      "tours_count": 2
+    }
+  ],
+  "meta": {
+    "source": "daytoursgalapagos.com, galapagosbluetides.com",
+    "scraped": "2026-06-18",
+    "currency": "USD",
+    "total_tours": 20
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "tourId": "sierra-negra-volcano",
+  "images": [
+    {
+      "id": "sierra-negra-volcano-main",
+      "source_url": "https://www.daytoursgalapagos.com/sierra-negra-pictures/sierra-negra-volcano-isabela-4.jpg",
+      "local_path": "scraper-data/images/tours/sierra-negra-volcano/main.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "main.jpg",
+        "webp_small": "main-small.webp (400px)",
+        "webp_full": "main.webp"
+      },
+      "original_width": 414,
+      "original_height": 400
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "tourId": "el-junco-lagoon",
+  "images": [
+    {
+      "id": "el-junco-lagoon-main",
+      "source_url": "https://www.daytoursgalapagos.com/el-junco-pictures/el-junco-lagoon-san-cristobal-4.jpg",
+      "local_path": "scraper-data/images/tours/el-junco-lagoon/main.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "main.jpg",
+        "webp_small": "main-small.webp (400px)",
+        "webp_full": "main.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "el-junco-lagoon-secondary-1",
+      "source_url": "https://www.daytoursgalapagos.com/el-junco-pictures/galapagos-giant-tortoises-4.jpg",
+      "local_path": "scraper-data/images/tours/el-junco-lagoon/secondary-1.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-1.jpg",
+        "webp_small": "secondary-1-small.webp (400px)",
+        "webp_full": "secondary-1.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "el-junco-lagoon-secondary-2",
+      "source_url": "https://www.daytoursgalapagos.com/el-junco-pictures/puerto-chino-beach-san-cristobal-island-4.jpg",
+      "local_path": "scraper-data/images/tours/el-junco-lagoon/secondary-2.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-2.jpg",
+        "webp_small": "secondary-2-small.webp (400px)",
+        "webp_full": "secondary-2.webp"
+      },
+      "original_width": 414,
+      "original_height": 276
+    },
+    {
+      "id": "el-junco-lagoon-secondary-3",
+      "source_url": "https://www.daytoursgalapagos.com/el-junco-pictures/person-next-to-sea-lions-4.jpg",
+      "local_path": "scraper-data/images/tours/el-junco-lagoon/secondary-3.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-3.jpg",
+        "webp_small": "secondary-3-small.webp (400px)",
+        "webp_full": "secondary-3.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    }
+  ]
+}

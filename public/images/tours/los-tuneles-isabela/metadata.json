@@ -1,0 +1,44 @@
+{
+  "tourId": "los-tuneles-isabela",
+  "images": [
+    {
+      "id": "los-tuneles-isabela-main",
+      "source_url": "https://www.daytoursgalapagos.com/los-tuneles-pictures/los-tuneles-isabela-island-4.jpg",
+      "local_path": "scraper-data/images/tours/los-tuneles-isabela/main.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "main.jpg",
+        "webp_small": "main-small.webp (400px)",
+        "webp_full": "main.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "los-tuneles-isabela-secondary-1",
+      "source_url": "https://www.daytoursgalapagos.com/los-tuneles-pictures/la-union-rock-4.jpg",
+      "local_path": "scraper-data/images/tours/los-tuneles-isabela/secondary-1.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-1.jpg",
+        "webp_small": "secondary-1-small.webp (400px)",
+        "webp_full": "secondary-1.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "los-tuneles-isabela-secondary-2",
+      "source_url": "https://www.daytoursgalapagos.com/los-tuneles-pictures/snorkeling-in-el-finado-4.jpg",
+      "local_path": "scraper-data/images/tours/los-tuneles-isabela/secondary-2.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-2.jpg",
+        "webp_small": "secondary-2-small.webp (400px)",
+        "webp_full": "secondary-2.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "tourId": "bay-tour-santa-cruz",
+  "images": [
+    {
+      "id": "bay-tour-santa-cruz-main",
+      "source_url": "https://www.daytoursgalapagos.com/tour-bahia-pictures/isla-santa-cruz-galapagos-4.jpg",
+      "local_path": "scraper-data/images/tours/bay-tour-santa-cruz/main.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "main.jpg",
+        "webp_small": "main-small.webp (400px)",
+        "webp_full": "main.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "bay-tour-santa-cruz-secondary-1",
+      "source_url": "https://www.daytoursgalapagos.com/tour-bahia-pictures/white-tip-channel-4.jpg",
+      "local_path": "scraper-data/images/tours/bay-tour-santa-cruz/secondary-1.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-1.jpg",
+        "webp_small": "secondary-1-small.webp (400px)",
+        "webp_full": "secondary-1.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "bay-tour-santa-cruz-secondary-2",
+      "source_url": "https://www.daytoursgalapagos.com/tour-bahia-pictures/canal-del-amor-4.jpg",
+      "local_path": "scraper-data/images/tours/bay-tour-santa-cruz/secondary-2.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-2.jpg",
+        "webp_small": "secondary-2-small.webp (400px)",
+        "webp_full": "secondary-2.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "bay-tour-santa-cruz-secondary-3",
+      "source_url": "https://www.daytoursgalapagos.com/tour-bahia-pictures/marine-iguanas-4.jpg",
+      "local_path": "scraper-data/images/tours/bay-tour-santa-cruz/secondary-3.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-3.jpg",
+        "webp_small": "secondary-3-small.webp (400px)",
+        "webp_full": "secondary-3.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "bay-tour-santa-cruz-secondary-4",
+      "source_url": "https://www.daytoursgalapagos.com/tour-bahia-pictures/people-swimming-in-las-grietas-santa-cruz-island-4.jpg",
+      "local_path": "scraper-data/images/tours/bay-tour-santa-cruz/secondary-4.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-4.jpg",
+        "webp_small": "secondary-4-small.webp (400px)",
+        "webp_full": "secondary-4.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    }
+  ]
+}

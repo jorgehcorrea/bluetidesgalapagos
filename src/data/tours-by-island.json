@@ -1,0 +1,351 @@
+{
+  "santa-cruz": {
+    "island": "Santa Cruz",
+    "tours": [
+      {
+        "id": "bartolome-island",
+        "title": "Bartolomé Island Tour",
+        "price": 245,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 80,
+          "snorkeling": 20,
+          "kayaking": 0
+        },
+        "difficulty": "moderate",
+        "mainImage": "public/images/tours/bartolome-island/main.webp"
+      },
+      {
+        "id": "north-seymour-island",
+        "title": "North Seymour Island Tour",
+        "price": 230,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 90,
+          "snorkeling": 10,
+          "kayaking": 0
+        },
+        "difficulty": "moderate",
+        "mainImage": "public/images/tours/north-seymour-island/main.webp"
+      },
+      {
+        "id": "isabela-island",
+        "title": "Isabela Island Day Tour",
+        "price": 215,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 80,
+          "snorkeling": 20,
+          "kayaking": 0
+        },
+        "difficulty": "easy-moderate",
+        "mainImage": "public/images/tours/isabela-island/main.webp"
+      },
+      {
+        "id": "tour-180-santa-cruz",
+        "title": "Tour 180° Santa Cruz Island",
+        "price": 215,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 10,
+          "snorkeling": 90,
+          "kayaking": 0
+        },
+        "difficulty": "easy-moderate",
+        "mainImage": "public/images/tours/tour-180-santa-cruz/main.webp"
+      },
+      {
+        "id": "pinzon-island",
+        "title": "Pinzón Island Tour",
+        "price": 155,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 5,
+          "snorkeling": 95,
+          "kayaking": 0
+        },
+        "difficulty": "easy",
+        "mainImage": "public/images/tours/pinzon-island/main.webp"
+      },
+      {
+        "id": "santa-fe-island",
+        "title": "Santa Fe Island Tour",
+        "price": 145,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 10,
+          "snorkeling": 90,
+          "kayaking": 0
+        },
+        "difficulty": "easy",
+        "mainImage": "public/images/tours/santa-fe-island/main.webp"
+      },
+      {
+        "id": "bay-tour-santa-cruz",
+        "title": "Bay Tour Santa Cruz Island",
+        "price": 72,
+        "duration": "Half Day",
+        "activities": {
+          "hiking": 50,
+          "snorkeling": 50,
+          "kayaking": 0
+        },
+        "difficulty": "easy",
+        "mainImage": "public/images/tours/bay-tour-santa-cruz/main.webp"
+      },
+      {
+        "id": "el-chato-reserve",
+        "title": "El Chato Reserve Highland Tour",
+        "price": 143,
+        "duration": "Half Day",
+        "activities": {
+          "hiking": 100,
+          "snorkeling": 0,
+          "kayaking": 0
+        },
+        "difficulty": "easy",
+        "mainImage": "public/images/tours/el-chato-reserve/main.webp"
+      },
+      {
+        "id": "south-plaza-island",
+        "title": "South Plaza Island Tour",
+        "price": 230,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 90,
+          "snorkeling": 10,
+          "kayaking": 0
+        },
+        "difficulty": "moderate",
+        "mainImage": "public/images/tours/south-plaza-island/main.webp"
+      },
+      {
+        "id": "diving-gordon-rocks",
+        "title": "Diving Tour — Gordon Rocks",
+        "price": 285,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 0,
+          "snorkeling": 0,
+          "kayaking": 0,
+          "diving": 100
+        },
+        "difficulty": "hard",
+        "mainImage": "public/images/tours/diving-gordon-rocks/main.webp"
+      },
+      {
+        "id": "diving-beginners",
+        "title": "Diving Tour for Beginners",
+        "price": 295,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 0,
+          "snorkeling": 0,
+          "kayaking": 0,
+          "diving": 100
+        },
+        "difficulty": "easy",
+        "mainImage": "public/images/tours/diving-beginners/main.webp"
+      },
+      {
+        "id": "diving-north-seymour",
+        "title": "Diving Tour — North Seymour Channel",
+        "price": 285,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 0,
+          "snorkeling": 0,
+          "kayaking": 0,
+          "diving": 100
+        },
+        "difficulty": "moderate",
+        "mainImage": "public/images/tours/diving-north-seymour/main.webp"
+      }
+    ]
+  },
+  "floreana": {
+    "island": "Floreana",
+    "tours": [
+      {
+        "id": "cormorant-point-floreana",
+        "title": "Cormorant Point & Enderby Islet Tour",
+        "price": 215,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 20,
+          "snorkeling": 80,
+          "kayaking": 0
+        },
+        "difficulty": "easy-moderate",
+        "mainImage": "public/images/tours/cormorant-point-floreana/main.webp"
+      },
+      {
+        "id": "floreana-island",
+        "title": "Floreana Island Tour",
+        "price": 215,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 80,
+          "snorkeling": 20,
+          "kayaking": 0
+        },
+        "difficulty": "moderate",
+        "mainImage": "public/images/tours/floreana-island/main.webp"
+      }
+    ]
+  },
+  "isabela": {
+    "island": "Isabela",
+    "tours": [
+      {
+        "id": "los-tuneles-isabela",
+        "title": "Los Túneles Cabo Rosa Tour",
+        "price": 187,
+        "duration": "Half Day",
+        "activities": {
+          "hiking": 20,
+          "snorkeling": 80,
+          "kayaking": 0
+        },
+        "difficulty": "easy",
+        "mainImage": "public/images/tours/los-tuneles-isabela/main.webp"
+      },
+      {
+        "id": "sierra-negra-volcano",
+        "title": "Sierra Negra Volcano Tour",
+        "price": 77,
+        "duration": "Half Day",
+        "activities": {
+          "hiking": 100,
+          "snorkeling": 0,
+          "kayaking": 0
+        },
+        "difficulty": "hard",
+        "mainImage": "public/images/tours/sierra-negra-volcano/main.webp"
+      },
+      {
+        "id": "sierra-negra-sulfur-mines",
+        "title": "Sierra Negra Volcano Sulfur Mines Tour",
+        "price": 110,
+        "duration": "Half Day",
+        "activities": {
+          "hiking": 100,
+          "snorkeling": 0,
+          "kayaking": 0
+        },
+        "difficulty": "hard",
+        "mainImage": "public/images/tours/sierra-negra-sulfur-mines/main.webp"
+      },
+      {
+        "id": "kayak-tintoreras",
+        "title": "Kayak Tour Tintoreras Islet",
+        "price": 75,
+        "duration": "Half Day",
+        "activities": {
+          "hiking": 0,
+          "snorkeling": 0,
+          "kayaking": 100
+        },
+        "difficulty": "easy",
+        "mainImage": "public/images/tours/kayak-tintoreras/main.webp"
+      }
+    ]
+  },
+  "san-cristobal": {
+    "island": "San Cristóbal",
+    "tours": [
+      {
+        "id": "360-san-cristobal",
+        "title": "Tour 360° San Cristóbal",
+        "price": 190,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 10,
+          "snorkeling": 90,
+          "kayaking": 0
+        },
+        "difficulty": "moderate",
+        "mainImage": "public/images/tours/360-san-cristobal/main.webp"
+      },
+      {
+        "id": "kicker-rock",
+        "title": "Kicker Rock (León Dormido) Tour",
+        "price": 160,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 20,
+          "snorkeling": 80,
+          "kayaking": 0
+        },
+        "difficulty": "moderate",
+        "mainImage": "public/images/tours/kicker-rock/main.webp"
+      },
+      {
+        "id": "el-junco-lagoon",
+        "title": "El Junco Lagoon Highland Tour",
+        "price": 149,
+        "duration": "Half Day",
+        "activities": {
+          "hiking": 90,
+          "snorkeling": 0,
+          "kayaking": 0
+        },
+        "difficulty": "easy",
+        "mainImage": "public/images/tours/el-junco-lagoon/main.webp"
+      },
+      {
+        "id": "espanola-island",
+        "title": "Española Island Tour",
+        "price": 320,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 80,
+          "snorkeling": 20,
+          "kayaking": 0
+        },
+        "difficulty": "moderate",
+        "mainImage": "public/images/tours/espanola-island/main.webp"
+      },
+      {
+        "id": "lobos-island",
+        "title": "Lobos Island Tour",
+        "price": 173,
+        "duration": "Half Day",
+        "activities": {
+          "hiking": 80,
+          "snorkeling": 20,
+          "kayaking": 0
+        },
+        "difficulty": "moderate",
+        "mainImage": "public/images/tours/lobos-island/main.webp"
+      },
+      {
+        "id": "punta-pitt",
+        "title": "Punta Pitt Tour",
+        "price": 275,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 80,
+          "snorkeling": 20,
+          "kayaking": 0
+        },
+        "difficulty": "hard",
+        "mainImage": "public/images/tours/punta-pitt/main.webp"
+      },
+      {
+        "id": "diving-kicker-rock",
+        "title": "Diving Tour — Kicker Rock",
+        "price": 285,
+        "duration": "Full Day",
+        "activities": {
+          "hiking": 0,
+          "snorkeling": 0,
+          "kayaking": 0,
+          "diving": 100
+        },
+        "difficulty": "moderate",
+        "mainImage": "public/images/tours/diving-kicker-rock/main.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "tourId": "tour-180-santa-cruz",
+  "images": [
+    {
+      "id": "tour-180-santa-cruz-main",
+      "source_url": "https://www.daytoursgalapagos.com/tour-180-fotos/person-snorkeling-next-to-a-sea-star-4.jpg",
+      "local_path": "scraper-data/images/tours/tour-180-santa-cruz/main.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "main.jpg",
+        "webp_small": "main-small.webp (400px)",
+        "webp_full": "main.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "tour-180-santa-cruz-secondary-1",
+      "source_url": "https://www.daytoursgalapagos.com/tour-180-fotos/tiburon-nadando-en-aguas-claras-4.png",
+      "local_path": "scraper-data/images/tours/tour-180-santa-cruz/secondary-1.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-1.jpg",
+        "webp_small": "secondary-1-small.webp (400px)",
+        "webp_full": "secondary-1.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "tour-180-santa-cruz-secondary-2",
+      "source_url": "https://www.daytoursgalapagos.com/tour-180-fotos/tortuga-marina-nadando-cerca-de-la-superficie-4.png",
+      "local_path": "scraper-data/images/tours/tour-180-santa-cruz/secondary-2.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-2.jpg",
+        "webp_small": "secondary-2-small.webp (400px)",
+        "webp_full": "secondary-2.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "tour-180-santa-cruz-secondary-3",
+      "source_url": "https://www.daytoursgalapagos.com/tour-180-fotos/lobo-marino-nadando-de-espaldas-islas-galapagos-4.png",
+      "local_path": "scraper-data/images/tours/tour-180-santa-cruz/secondary-3.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-3.jpg",
+        "webp_small": "secondary-3-small.webp (400px)",
+        "webp_full": "secondary-3.webp"
+      },
+      "original_width": 414,
+      "original_height": 400
+    },
+    {
+      "id": "tour-180-santa-cruz-secondary-4",
+      "source_url": "https://www.daytoursgalapagos.com/tour-180-fotos/isla-daphne-galapagos-vista-desde-barco-4.png",
+      "local_path": "scraper-data/images/tours/tour-180-santa-cruz/secondary-4.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-4.jpg",
+        "webp_small": "secondary-4-small.webp (400px)",
+        "webp_full": "secondary-4.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "tour-180-santa-cruz-secondary-5",
+      "source_url": "https://www.daytoursgalapagos.com/tour-180-fotos/piquero-patas-azules-con-alas-extendidas-4.png",
+      "local_path": "scraper-data/images/tours/tour-180-santa-cruz/secondary-5.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-5.jpg",
+        "webp_small": "secondary-5-small.webp (400px)",
+        "webp_full": "secondary-5.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    }
+  ]
+}

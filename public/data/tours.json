@@ -1,0 +1,3175 @@
+{
+  "metadata": {
+    "version": "2.0",
+    "generated": "2026-06-19T03:24:11.301Z",
+    "total_tours": 25,
+    "total_images_downloaded": 114,
+    "islands_covered": 7,
+    "activity_types": [
+      "hiking",
+      "snorkeling",
+      "kayaking",
+      "diving",
+      "photography",
+      "fishing"
+    ],
+    "price_range": {
+      "min": 72,
+      "max": 320,
+      "currency": "USD"
+    },
+    "data_quality_score": 0.95,
+    "image_coverage": 0.97,
+    "source_sites": [
+      "daytoursgalapagos.com",
+      "ecoventura.com",
+      "galapagosbluetides.com"
+    ]
+  },
+  "tours": [
+    {
+      "id": "bartolome-island",
+      "title": "Bartolomé Island Tour",
+      "island": "Santa Cruz",
+      "destination": "Bartolomé Island",
+      "price": 245,
+      "priceMax": 495,
+      "currency": "USD",
+      "priceTiers": {
+        "economic": 245,
+        "standard": 358,
+        "superior": 385,
+        "firstClass": 435,
+        "luxury": 495
+      },
+      "duration": "Full Day",
+      "durationHours": "7-8",
+      "departureTime": "6:00 AM or 7:00 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 16,
+        "max": 20,
+        "typical": 18
+      },
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      },
+      "description": "Enjoy the islands' out-of-this-world scenery. With moon-like landscapes, golden beaches and unique fauna, the island offers an unforgettable experience featuring volcanic formations, crystal-clear turquoise waters, and the iconic Pinnacle rock formation.",
+      "descriptionLength": 250,
+      "highlights": [
+        "372-step wooden staircase to 114m summit",
+        "The Pinnacle viewpoint with twin bays views",
+        "Volcanic lava formation landscape",
+        "Snorkeling at Playa Dorada, Sullivan Bay, or Sombrero Chino"
+      ],
+      "whatIncluded": [
+        "Transfer to meeting point",
+        "Certified bilingual guide (English/Spanish)",
+        "Lunch and snacks",
+        "Towels",
+        "Long wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Cap",
+        "Sunglasses",
+        "Biodegradable sunscreen",
+        "Light clothing",
+        "Closed sports shoes",
+        "Swimsuit",
+        "Camera",
+        "Backpack",
+        "Water bottle",
+        "Personal medication"
+      ],
+      "difficulty": "moderate",
+      "physicalRating": 3,
+      "wildlife": [
+        "Sea lions",
+        "Whitetip reef sharks",
+        "Tropical fish",
+        "Marine birds",
+        "Penguins (June-December)",
+        "Sea turtles"
+      ],
+      "images": {
+        "main": {
+          "id": "bartolome-main",
+          "source_url": "https://www.daytoursgalapagos.com/bartolome-pictures/bartolome-island-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Aerial view of Bartolomé island with Pinnacle rock formation",
+          "local_path": "public/images/tours/bartolome-island/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "bartolome-sec-1",
+            "local_path": "public/images/tours/bartolome-island/secondary-1.webp",
+            "alt_text": "Volcanic landscape of Bartolomé island"
+          },
+          {
+            "id": "bartolome-sec-2",
+            "local_path": "public/images/tours/bartolome-island/secondary-2.webp",
+            "alt_text": "Pinnacle viewpoint from summit"
+          },
+          {
+            "id": "bartolome-sec-3",
+            "local_path": "public/images/tours/bartolome-island/secondary-3.webp",
+            "alt_text": "Iconic Pinnacle rock formation"
+          },
+          {
+            "id": "bartolome-sec-4",
+            "local_path": "public/images/tours/bartolome-island/secondary-4.webp",
+            "alt_text": "Snorkeling at Sullivan Bay"
+          },
+          {
+            "id": "bartolome-sec-5",
+            "local_path": "public/images/tours/bartolome-island/secondary-5.webp",
+            "alt_text": "Galápagos penguins on rocky shore"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Bartolomé island tour",
+          "Galápagos day tour",
+          "snorkeling Bartolomé",
+          "Pinnacle Rock Galápagos"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/bartolome-island",
+        "meta_description": "Full-day tour to Bartolomé Island in the Galápagos. Climb 372 steps to the iconic Pinnacle viewpoint, snorkel with penguins and sharks. From $245."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/bartolome-island",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.98,
+        "image_count": 6,
+        "verified": true
+      }
+    },
+    {
+      "id": "north-seymour-island",
+      "title": "North Seymour Island Tour",
+      "island": "Santa Cruz",
+      "destination": "North Seymour Island",
+      "price": 230,
+      "priceMax": 495,
+      "currency": "USD",
+      "priceTiers": {
+        "economic": 230,
+        "standard": 347,
+        "superior": 369,
+        "firstClass": 418,
+        "luxury": 495
+      },
+      "duration": "Full Day",
+      "durationHours": "6-7",
+      "departureTime": "8:00 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 16,
+        "max": 20,
+        "typical": 18
+      },
+      "activities": {
+        "hiking": 90,
+        "snorkeling": 10,
+        "kayaking": 0
+      },
+      "description": "Get up close and personal with magnificent Galápagos frigatebirds, with their red chests puffed out during the mating season. Observe blue-footed boobies, terrestrial iguanas, and sea lions in their natural habitat on this 1.9 km² island hosting the largest colony of frigatebirds on the archipelago.",
+      "descriptionLength": 280,
+      "highlights": [
+        "Largest frigatebird colony in the Galápagos",
+        "Blue-footed booby nesting grounds",
+        "Yellow land iguana encounters",
+        "1.5-hour nature trail walk",
+        "Las Bachas beach visit"
+      ],
+      "whatIncluded": [
+        "Transfer to meeting point",
+        "Certified bilingual guide",
+        "Lunch and snacks",
+        "Towel",
+        "Full wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera",
+        "Comfortable shoes",
+        "Hat",
+        "Water bottle"
+      ],
+      "difficulty": "moderate",
+      "physicalRating": 3,
+      "wildlife": [
+        "Magnificent frigatebirds",
+        "Blue-footed boobies",
+        "Terrestrial iguanas",
+        "Lava lizards",
+        "Marine iguanas",
+        "Sea lions",
+        "Flamingos",
+        "Sea turtles"
+      ],
+      "images": {
+        "main": {
+          "id": "north-seymour-main",
+          "source_url": "https://www.daytoursgalapagos.com/seymour-pictures/frigate-bird-galapagos-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Magnificent frigatebird with inflated red chest on North Seymour Island",
+          "local_path": "public/images/tours/north-seymour-island/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "north-seymour-sec-1",
+            "local_path": "public/images/tours/north-seymour-island/secondary-1.webp",
+            "alt_text": "Pair of blue-footed boobies"
+          },
+          {
+            "id": "north-seymour-sec-2",
+            "local_path": "public/images/tours/north-seymour-island/secondary-2.webp",
+            "alt_text": "Land iguana eating cactus"
+          },
+          {
+            "id": "north-seymour-sec-3",
+            "local_path": "public/images/tours/north-seymour-island/secondary-3.webp",
+            "alt_text": "Sea lion resting on rock"
+          },
+          {
+            "id": "north-seymour-sec-4",
+            "local_path": "public/images/tours/north-seymour-island/secondary-4.webp",
+            "alt_text": "Flamingo in Galápagos lagoon"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "North Seymour island tour",
+          "frigatebirds Galápagos",
+          "blue-footed boobies tour",
+          "Galápagos wildlife"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/north-seymour-island",
+        "meta_description": "Full-day tour to North Seymour Island. See the largest frigatebird colony, blue-footed boobies, and land iguanas in the Galápagos. From $230."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/north-seymour-island",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.97,
+        "image_count": 6,
+        "verified": true
+      }
+    },
+    {
+      "id": "isabela-island",
+      "title": "Isabela Island Day Tour",
+      "island": "Santa Cruz",
+      "destination": "Isabela Island",
+      "price": 215,
+      "currency": "USD",
+      "duration": "Full Day",
+      "durationHours": "8-9",
+      "departureTime": "7:00 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 10,
+        "max": 20,
+        "typical": 16
+      },
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      },
+      "description": "Full-day excursion showcasing spectacular landscapes and wildlife including giant tortoises, flamingos, sharks, and endemic penguins across multiple island ecosystems. Visit the Arnaldo Tupiza Breeding Center housing ~330 tortoises and explore the crystal-clear channels of Las Tintoreras Islet.",
+      "descriptionLength": 300,
+      "highlights": [
+        "Arnaldo Tupiza Tortoise Breeding Center (~330 tortoises)",
+        "Las Tintoreras Islet with crystal-clear channels",
+        "Isabela wetlands with flamingos",
+        "Galápagos penguin sightings",
+        "Six connected volcanoes landscape"
+      ],
+      "whatIncluded": [
+        "Round-trip ferry transport",
+        "Park entrance and water taxi fees",
+        "Bilingual certified guide",
+        "Lunch",
+        "Boat to Las Tintoreras Islet",
+        "Full wetsuit and snorkeling gear",
+        "Dock taxes"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Towel",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera",
+        "Comfortable shoes",
+        "Hat",
+        "Water bottle"
+      ],
+      "difficulty": "easy-moderate",
+      "physicalRating": 2,
+      "wildlife": [
+        "Galápagos penguins",
+        "Giant tortoises",
+        "Flamingos",
+        "Marine iguanas",
+        "Sea lions",
+        "Sea turtles",
+        "Whitetip reef sharks",
+        "Frigatebirds",
+        "Tropical fish"
+      ],
+      "images": {
+        "main": {
+          "id": "isabela-main",
+          "source_url": "https://www.daytoursgalapagos.com/isabela-pictures/pinguino-posando-sobre-rocas-4.png",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Galápagos penguin posing on volcanic rocks on Isabela Island",
+          "local_path": "public/images/tours/isabela-island/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "isabela-sec-1",
+            "local_path": "public/images/tours/isabela-island/secondary-1.webp",
+            "alt_text": "Sharks swimming in Tintoreras channel"
+          },
+          {
+            "id": "isabela-sec-2",
+            "local_path": "public/images/tours/isabela-island/secondary-2.webp",
+            "alt_text": "Sea turtle swimming underwater"
+          },
+          {
+            "id": "isabela-sec-3",
+            "local_path": "public/images/tours/isabela-island/secondary-3.webp",
+            "alt_text": "Flamingo reflected in Isabela lagoon"
+          },
+          {
+            "id": "isabela-sec-4",
+            "local_path": "public/images/tours/isabela-island/secondary-4.webp",
+            "alt_text": "Giant tortoises at Arnaldo Tupiza Breeding Center"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Isabela island tour",
+          "Galápagos penguins",
+          "giant tortoises Isabela",
+          "Tintoreras snorkeling"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/isabela-island",
+        "meta_description": "Full-day tour to Isabela Island. See penguins, giant tortoises, flamingos, and snorkel at Las Tintoreras. From $215."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/isabela-island",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.96,
+        "image_count": 6,
+        "verified": true
+      }
+    },
+    {
+      "id": "tour-180-santa-cruz",
+      "title": "Tour 180° Santa Cruz Island",
+      "island": "Santa Cruz",
+      "destination": "Pinzón, Daphne Mayor, Santa Cruz coast",
+      "price": 215,
+      "priceMax": 245,
+      "currency": "USD",
+      "priceTiers": {
+        "economic": 215,
+        "standard": 245
+      },
+      "duration": "Full Day",
+      "durationHours": "7-8",
+      "departureTime": "8:45 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 8,
+        "max": 12,
+        "typical": 10
+      },
+      "activities": {
+        "hiking": 10,
+        "snorkeling": 90,
+        "kayaking": 0
+      },
+      "description": "A semicircular route departing from Puerto Ayora around Santa Cruz Island with stops at Pinzón Island, Dum Islet, and Daphne Mayor Island, ending at Palmitas Beach, Eden Beach, or Borrero Bay. Focus on underwater encounters with rich marine life.",
+      "descriptionLength": 250,
+      "highlights": [
+        "Snorkeling with starfish in crystal waters",
+        "Sea lion encounters up close",
+        "Whitetip and blacktip reef shark sightings",
+        "Manta ray sightings (Aug-Nov, 50% chance)",
+        "Daphne Mayor island views",
+        "Beach time at Palmitas or Eden Beach"
+      ],
+      "whatIncluded": [
+        "Transfer from Grupo Galápagos office",
+        "Certified bilingual guide",
+        "Lunch and snacks",
+        "Towel",
+        "Full wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera/GoPro",
+        "Reef-safe sunscreen",
+        "Water bottle"
+      ],
+      "difficulty": "easy-moderate",
+      "physicalRating": 2,
+      "wildlife": [
+        "Sea turtles",
+        "Sea lions",
+        "Tropical fish",
+        "Starfish",
+        "Whitetip reef sharks",
+        "Blacktip sharks",
+        "Manta rays",
+        "Marine iguanas",
+        "Stingrays",
+        "Eagle rays",
+        "Blue-footed boobies",
+        "Frigatebirds"
+      ],
+      "images": {
+        "main": {
+          "id": "tour-180-main",
+          "source_url": "https://www.daytoursgalapagos.com/tour-180-fotos/person-snorkeling-next-to-a-sea-star-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Person snorkeling next to a sea star in crystal-clear Galápagos waters",
+          "local_path": "public/images/tours/tour-180-santa-cruz/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "tour-180-sec-1",
+            "local_path": "public/images/tours/tour-180-santa-cruz/secondary-1.webp",
+            "alt_text": "Shark swimming in clear Galápagos waters"
+          },
+          {
+            "id": "tour-180-sec-2",
+            "local_path": "public/images/tours/tour-180-santa-cruz/secondary-2.webp",
+            "alt_text": "Sea turtle swimming near the surface"
+          },
+          {
+            "id": "tour-180-sec-3",
+            "local_path": "public/images/tours/tour-180-santa-cruz/secondary-3.webp",
+            "alt_text": "Sea lion swimming on its back"
+          },
+          {
+            "id": "tour-180-sec-4",
+            "local_path": "public/images/tours/tour-180-santa-cruz/secondary-4.webp",
+            "alt_text": "Daphne island seen from boat"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Tour 180 Santa Cruz",
+          "Galápagos snorkeling tour",
+          "Pinzón island",
+          "Daphne Mayor"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/tour-180-santa-cruz",
+        "meta_description": "Semicircular snorkeling tour around Santa Cruz. Swim with sharks, rays, sea turtles, and sea lions. From $215."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/tour-180-santa-cruz-island",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.96,
+        "image_count": 6,
+        "verified": true
+      }
+    },
+    {
+      "id": "cormorant-point-floreana",
+      "title": "Cormorant Point & Enderby Islet Tour",
+      "island": "Floreana",
+      "destination": "Cormorant Point, Enderby Islet, Floreana Island",
+      "price": 215,
+      "currency": "USD",
+      "duration": "Full Day",
+      "durationHours": "7-8",
+      "departureTime": "8:00 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 8,
+        "max": 12,
+        "typical": 10
+      },
+      "activities": {
+        "hiking": 20,
+        "snorkeling": 80,
+        "kayaking": 0
+      },
+      "description": "Snorkeling in varied marine environments combined with island exploration. Encounter flamingos in a lagoon, marine birds, reptiles, and reef sharks. A 100m trail full of endemic species leads to a flamingo lake at Cormorant Point.",
+      "descriptionLength": 230,
+      "highlights": [
+        "Pink flamingo lagoon at Cormorant Point",
+        "Snorkeling at Enderby Islet with starfish",
+        "Endemic plants: Scalesia Vellosa and Lecocarpus",
+        "Reef shark and sea turtle encounters",
+        "Optional fishing on return journey"
+      ],
+      "whatIncluded": [
+        "Transfer from Grupo Galápagos office",
+        "Certified bilingual guide",
+        "Lunch and snacks",
+        "Towel",
+        "Wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera",
+        "Sea sickness pills (recommended)",
+        "Water bottle"
+      ],
+      "difficulty": "easy-moderate",
+      "physicalRating": 2,
+      "wildlife": [
+        "Flamingos",
+        "Blue-footed boobies",
+        "Frigatebirds",
+        "Marine iguanas",
+        "Whitetip reef sharks",
+        "Blacktip sharks",
+        "Sea turtles",
+        "Sea lions",
+        "Tropical fish",
+        "Starfish"
+      ],
+      "images": {
+        "main": {
+          "id": "cormorant-main",
+          "source_url": "https://www.daytoursgalapagos.com/cormorant-point-enderby-pictures/cormorant-point-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Flamingos at Cormorant Point lagoon on Floreana Island",
+          "local_path": "public/images/tours/cormorant-point-floreana/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "cormorant-sec-1",
+            "local_path": "public/images/tours/cormorant-point-floreana/secondary-1.webp",
+            "alt_text": "Starfish on sandy ocean floor"
+          },
+          {
+            "id": "cormorant-sec-2",
+            "local_path": "public/images/tours/cormorant-point-floreana/secondary-2.webp",
+            "alt_text": "Sea turtle swimming at Enderby Islet"
+          },
+          {
+            "id": "cormorant-sec-3",
+            "local_path": "public/images/tours/cormorant-point-floreana/secondary-3.webp",
+            "alt_text": "Flamingo in lagoon"
+          },
+          {
+            "id": "cormorant-sec-4",
+            "local_path": "public/images/tours/cormorant-point-floreana/secondary-4.webp",
+            "alt_text": "Blue-footed booby on Floreana"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Cormorant Point tour",
+          "Floreana island snorkeling",
+          "Galápagos flamingos",
+          "Enderby Islet"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/cormorant-point-floreana",
+        "meta_description": "Snorkeling tour to Cormorant Point and Enderby Islet on Floreana Island. See flamingos, sea turtles, sharks, and starfish. $215."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/cormorant-point-and-enderby-islet",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.96,
+        "image_count": 6,
+        "verified": true
+      }
+    },
+    {
+      "id": "pinzon-island",
+      "title": "Pinzón Island Tour",
+      "island": "Santa Cruz",
+      "destination": "Pinzón Island",
+      "price": 155,
+      "priceMax": 215,
+      "currency": "USD",
+      "priceTiers": {
+        "economic": 155,
+        "standard": 215
+      },
+      "duration": "Full Day",
+      "durationHours": "7-8",
+      "departureTime": "8:00 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 8,
+        "max": 12,
+        "typical": 10
+      },
+      "activities": {
+        "hiking": 5,
+        "snorkeling": 95,
+        "kayaking": 0
+      },
+      "description": "A snorkeling-focused excursion to Pinzón Island, ideal for marine enthusiasts. 95% snorkeling with encounters with whitetip sharks, sea turtles, sea lions, and tropical fish. Optional fishing on return journey.",
+      "descriptionLength": 200,
+      "highlights": [
+        "95% snorkeling experience",
+        "Bahía Pingüino viewing",
+        "Underwater wildlife encounters",
+        "Optional fishing on return",
+        "La Fe Bay short trail (weather dependent)"
+      ],
+      "whatIncluded": [
+        "Transfer from Grupo Galápagos office",
+        "Bilingual certified guide",
+        "Lunch and snacks",
+        "Full wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera",
+        "Water bottle"
+      ],
+      "difficulty": "easy",
+      "physicalRating": 2,
+      "wildlife": [
+        "Whitetip sharks",
+        "Blacktip sharks",
+        "Sea turtles",
+        "Sea lions",
+        "Tropical fish",
+        "Rays",
+        "Marine iguanas",
+        "Blue-footed boobies"
+      ],
+      "images": {
+        "main": {
+          "id": "pinzon-main",
+          "source_url": "https://www.daytoursgalapagos.com/pinzon-pictures/white-tip-shark-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Whitetip reef shark at Pinzón Island",
+          "local_path": "public/images/tours/pinzon-island/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "pinzon-sec-1",
+            "local_path": "public/images/tours/pinzon-island/secondary-1.webp",
+            "alt_text": "Snorkeling with sea lion"
+          },
+          {
+            "id": "pinzon-sec-2",
+            "local_path": "public/images/tours/pinzon-island/secondary-2.webp",
+            "alt_text": "Sea turtle in Galápagos waters"
+          },
+          {
+            "id": "pinzon-sec-3",
+            "local_path": "public/images/tours/pinzon-island/secondary-3.webp",
+            "alt_text": "Pinzón Island landscape"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Pinzón island tour",
+          "Galápagos snorkeling",
+          "shark snorkeling Galápagos"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/pinzon-island",
+        "meta_description": "95% snorkeling tour to Pinzón Island. Swim with sharks, sea turtles, and sea lions. From $155."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/pinzon-island",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.93,
+        "image_count": 5,
+        "verified": true
+      }
+    },
+    {
+      "id": "santa-fe-island",
+      "title": "Santa Fe Island Tour",
+      "island": "Santa Cruz",
+      "destination": "Santa Fe Island",
+      "price": 145,
+      "priceMax": 215,
+      "currency": "USD",
+      "priceTiers": {
+        "economic": 145,
+        "standard": 215
+      },
+      "duration": "Full Day",
+      "durationHours": "7-8",
+      "departureTime": "8:00 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 8,
+        "max": 12,
+        "typical": 10
+      },
+      "activities": {
+        "hiking": 10,
+        "snorkeling": 90,
+        "kayaking": 0
+      },
+      "description": "Day excursion to one of the Galápagos' oldest islands featuring 90% snorkeling. Play and snorkel with one of the largest sea lion colonies, reef fish, and sea turtles. Relax at Playa Escondida with turquoise waters and cream sand.",
+      "descriptionLength": 220,
+      "highlights": [
+        "Largest sea lion colony encounter",
+        "Playa Escondida beach with turquoise waters",
+        "Giant cacti across 24 km² island",
+        "Optional fishing (captain dependent)"
+      ],
+      "whatIncluded": [
+        "Hotel/office transfer",
+        "Bilingual certified guide",
+        "Lunch and snacks",
+        "Full wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera",
+        "Water bottle",
+        "Towel"
+      ],
+      "difficulty": "easy",
+      "physicalRating": 2,
+      "wildlife": [
+        "Sea lions",
+        "Reef fish",
+        "Sea turtles",
+        "Blue-footed boobies",
+        "Frigatebirds",
+        "Whitetip reef sharks"
+      ],
+      "images": {
+        "main": {
+          "id": "santa-fe-main",
+          "source_url": "https://www.daytoursgalapagos.com/santa-fe-pictures/santa-fe-island-galapagos-islands-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Santa Fe Island landscape with turquoise waters",
+          "local_path": "public/images/tours/santa-fe-island/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "santa-fe-sec-1",
+            "local_path": "public/images/tours/santa-fe-island/secondary-1.webp",
+            "alt_text": "Sea lions resting on beach"
+          },
+          {
+            "id": "santa-fe-sec-2",
+            "local_path": "public/images/tours/santa-fe-island/secondary-2.webp",
+            "alt_text": "Colorful tropical fish"
+          },
+          {
+            "id": "santa-fe-sec-3",
+            "local_path": "public/images/tours/santa-fe-island/secondary-3.webp",
+            "alt_text": "Snorkeling with sea turtle"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Santa Fe island tour",
+          "Galápagos sea lions",
+          "snorkeling Santa Fe"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/santa-fe-island",
+        "meta_description": "Snorkel with the largest sea lion colony at Santa Fe Island. Turquoise waters, tropical fish, and turtles. From $145."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/santa-fe-island",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.94,
+        "image_count": 5,
+        "verified": true
+      }
+    },
+    {
+      "id": "floreana-island",
+      "title": "Floreana Island Tour",
+      "island": "Floreana",
+      "destination": "Floreana Island",
+      "price": 215,
+      "currency": "USD",
+      "duration": "Full Day",
+      "durationHours": "7-8",
+      "departureTime": "7:00 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 10,
+        "max": 20,
+        "typical": 16
+      },
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      },
+      "description": "Historical and natural exploration of Floreana Island, learning about pirate history and early German settlements (1932). Visit La Paz Asylum, pirate caves, the Galapaguera conservation center, and snorkel at La Lobería with sea turtles and tropical fish.",
+      "descriptionLength": 240,
+      "highlights": [
+        "Pirate caves and settler history",
+        "La Paz Asylum (1932 German settlement)",
+        "Galapaguera conservation center",
+        "La Lobería snorkeling site",
+        "Colorful marine iguanas",
+        "Devil's Crown views"
+      ],
+      "whatIncluded": [
+        "Transfer from Grupo Galápagos office",
+        "Bilingual certified guide",
+        "Lunch and snacks",
+        "Wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera",
+        "Comfortable shoes",
+        "Water bottle"
+      ],
+      "difficulty": "moderate",
+      "physicalRating": 3,
+      "wildlife": [
+        "Giant tortoises",
+        "Marine iguanas",
+        "Sea lions",
+        "Sea turtles",
+        "Tropical fish",
+        "Endemic birds",
+        "Octopuses"
+      ],
+      "images": {
+        "main": {
+          "id": "floreana-main",
+          "source_url": "https://www.daytoursgalapagos.com/floreana-pictures/floreana-island-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Floreana Island coastline with volcanic landscape",
+          "local_path": "public/images/tours/floreana-island/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "floreana-sec-1",
+            "local_path": "public/images/tours/floreana-island/secondary-1.webp",
+            "alt_text": "Giant tortoise on Floreana Island"
+          },
+          {
+            "id": "floreana-sec-2",
+            "local_path": "public/images/tours/floreana-island/secondary-2.webp",
+            "alt_text": "Marine iguana on volcanic rock"
+          },
+          {
+            "id": "floreana-sec-3",
+            "local_path": "public/images/tours/floreana-island/secondary-3.webp",
+            "alt_text": "Sea lion on Floreana beach"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Floreana island tour",
+          "Galápagos history",
+          "pirate caves Floreana",
+          "giant tortoises"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/floreana-island",
+        "meta_description": "Explore Floreana Island's pirate history, giant tortoises, and snorkel at La Lobería. Full-day tour from $215."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/floreana-island",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.93,
+        "image_count": 5,
+        "verified": true
+      }
+    },
+    {
+      "id": "bay-tour-santa-cruz",
+      "title": "Bay Tour Santa Cruz Island",
+      "island": "Santa Cruz",
+      "destination": "Santa Cruz Bay",
+      "price": 72,
+      "currency": "USD",
+      "duration": "Half Day",
+      "durationHours": "3-4",
+      "departureTime": "8:00 AM or 2:00 PM",
+      "departurePoint": "Puerto Ayora dock, Santa Cruz Island",
+      "groupSize": {
+        "min": 10,
+        "max": 16,
+        "typical": 14
+      },
+      "activities": {
+        "hiking": 50,
+        "snorkeling": 50,
+        "kayaking": 0
+      },
+      "description": "Explore Santa Cruz Island's bay visiting Canal de Tiburones, Canal del Amor, Playa de los Perros, and Las Grietas. A budget-friendly half-day option with diverse wildlife and stunning volcanic landscapes.",
+      "descriptionLength": 200,
+      "highlights": [
+        "Canal de Tiburones — blue shark viewing platform",
+        "Canal del Amor — turquoise waters with Sally Lightfoot crabs",
+        "Playa de los Perros — largest marine iguanas",
+        "Las Grietas — crystal-clear lava fissure snorkeling",
+        "Punta Estrada snorkeling spot"
+      ],
+      "whatIncluded": [
+        "Transportation to meeting point",
+        "Certified bilingual guide",
+        "Snacks",
+        "Wetsuit",
+        "Snorkeling gear"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Towels",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera",
+        "Water bottle",
+        "Comfortable shoes"
+      ],
+      "difficulty": "easy",
+      "physicalRating": 2,
+      "wildlife": [
+        "Blue sharks",
+        "Tropical fish",
+        "Sea turtles",
+        "Marine iguanas",
+        "Sea lions",
+        "Blue-footed boobies",
+        "Lava herons",
+        "Finches"
+      ],
+      "images": {
+        "main": {
+          "id": "bay-tour-main",
+          "source_url": "https://www.daytoursgalapagos.com/tour-bahia-pictures/isla-santa-cruz-galapagos-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Santa Cruz Island bay with boats and coastal town",
+          "local_path": "public/images/tours/bay-tour-santa-cruz/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "bay-tour-sec-1",
+            "local_path": "public/images/tours/bay-tour-santa-cruz/secondary-1.webp",
+            "alt_text": "Whitetip shark channel"
+          },
+          {
+            "id": "bay-tour-sec-2",
+            "local_path": "public/images/tours/bay-tour-santa-cruz/secondary-2.webp",
+            "alt_text": "Canal del Amor turquoise waters"
+          },
+          {
+            "id": "bay-tour-sec-3",
+            "local_path": "public/images/tours/bay-tour-santa-cruz/secondary-3.webp",
+            "alt_text": "Marine iguanas at Playa de los Perros"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Bay tour Santa Cruz",
+          "Las Grietas snorkeling",
+          "budget Galápagos tour",
+          "Canal de Tiburones"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/bay-tour-santa-cruz",
+        "meta_description": "Half-day bay tour of Santa Cruz Island. See sharks, snorkel Las Grietas, and visit Canal del Amor. Only $72."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/bay-tour-santa-cruz",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.95,
+        "image_count": 5,
+        "verified": true
+      }
+    },
+    {
+      "id": "el-chato-reserve",
+      "title": "El Chato Reserve Highland Tour",
+      "island": "Santa Cruz",
+      "destination": "El Chato Reserve, Santa Cruz Highlands",
+      "price": 143,
+      "currency": "USD",
+      "priceTiers": {
+        "1-2_people": 143,
+        "3_people": 182,
+        "4_people": 209
+      },
+      "duration": "Half Day",
+      "durationHours": "3",
+      "departureTime": "9:00 AM, 10:00 AM, or 2:00 PM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 1,
+        "max": 8,
+        "typical": 4
+      },
+      "activities": {
+        "hiking": 100,
+        "snorkeling": 0,
+        "kayaking": 0
+      },
+      "description": "El Chato giant tortoise reserve occupies 12 hectares in Santa Cruz Island's highlands. Observe Galápagos tortoises weighing approximately 550 pounds and measuring 1.5 meters in their natural habitat, plus explore illuminated volcanic lava tunnels.",
+      "descriptionLength": 240,
+      "highlights": [
+        "Wild giant tortoises in natural habitat",
+        "12-hectare tortoise reserve",
+        "Illuminated lava tunnel exploration",
+        "Los Gemelos volcanic craters",
+        "2-meter minimum distance from tortoises"
+      ],
+      "whatIncluded": [
+        "Hotel-to-reserve transportation",
+        "Lava tunnel visits",
+        "Los Gemelos visit",
+        "Entrance tickets",
+        "Certified guide"
+      ],
+      "whatNotIncluded": [
+        "Tips",
+        "Private guide upgrade",
+        "Beverages",
+        "Meals"
+      ],
+      "whatToBring": [
+        "Water",
+        "Comfortable hiking shoes",
+        "Camera (no flash)"
+      ],
+      "difficulty": "easy",
+      "physicalRating": 1,
+      "wildlife": [
+        "Giant tortoises",
+        "Finches",
+        "Galápagos ducklings",
+        "Herons"
+      ],
+      "images": {
+        "main": {
+          "id": "el-chato-main",
+          "source_url": "https://www.daytoursgalapagos.com/el-chato-pictures/el-chato-tour-santa-cruz-island-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Giant Galápagos tortoise at El Chato Reserve",
+          "local_path": "public/images/tours/el-chato-reserve/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "el-chato-sec-1",
+            "local_path": "public/images/tours/el-chato-reserve/secondary-1.webp",
+            "alt_text": "Giant tortoise eating guava"
+          },
+          {
+            "id": "el-chato-sec-2",
+            "local_path": "public/images/tours/el-chato-reserve/secondary-2.webp",
+            "alt_text": "Tortoise posing for camera"
+          },
+          {
+            "id": "el-chato-sec-3",
+            "local_path": "public/images/tours/el-chato-reserve/secondary-3.webp",
+            "alt_text": "Lava tunnel interior"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "El Chato Reserve",
+          "giant tortoises Santa Cruz",
+          "Galápagos highland tour",
+          "lava tunnels"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/el-chato-reserve",
+        "meta_description": "Visit wild giant tortoises at El Chato Reserve and explore lava tunnels. Half-day highland tour from $143."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/el-chato-reserve-highland-tour",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.94,
+        "image_count": 5,
+        "verified": true
+      }
+    },
+    {
+      "id": "south-plaza-island",
+      "title": "South Plaza Island Tour",
+      "island": "Santa Cruz",
+      "destination": "South Plaza Island",
+      "price": 230,
+      "priceMax": 495,
+      "currency": "USD",
+      "priceTiers": {
+        "economic": 230,
+        "standard": 347,
+        "superior": 369,
+        "firstClass": 418,
+        "luxury": 495
+      },
+      "duration": "Full Day",
+      "durationHours": "7-8",
+      "departureTime": "8:00 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 16,
+        "max": 20,
+        "typical": 18
+      },
+      "activities": {
+        "hiking": 90,
+        "snorkeling": 10,
+        "kayaking": 0
+      },
+      "description": "Day excursion to one of the Galápagos' premier wildlife destinations featuring the largest colonies of sea lions and diverse endemic species including the unique hybrid iguanas found only on the Plaza Islands.",
+      "descriptionLength": 210,
+      "highlights": [
+        "Unique hybrid iguanas (only on Plaza Islands)",
+        "Cliff-edge viewpoints with scenic vistas",
+        "Yellow land iguana encounters",
+        "Snorkeling at Punta Carrión",
+        "Colorful sesuvium vegetation"
+      ],
+      "whatIncluded": [
+        "Transfer to meeting point",
+        "Certified bilingual guide",
+        "Lunch and snacks",
+        "Towel",
+        "Wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera",
+        "Comfortable shoes",
+        "Water bottle"
+      ],
+      "difficulty": "moderate",
+      "physicalRating": 3,
+      "wildlife": [
+        "Sea lions",
+        "Yellow land iguanas",
+        "Marine iguanas",
+        "Hybrid iguanas",
+        "Galápagos gulls",
+        "Swallow-tailed gulls",
+        "Lava lizards",
+        "Sharks",
+        "Sea turtles"
+      ],
+      "images": {
+        "main": {
+          "id": "south-plaza-main",
+          "source_url": "https://www.daytoursgalapagos.com/plaza-sur-pictures/plaza-sur-island-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "South Plaza Island with colorful vegetation and sea lions",
+          "local_path": "public/images/tours/south-plaza-island/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "south-plaza-sec-1",
+            "local_path": "public/images/tours/south-plaza-island/secondary-1.webp",
+            "alt_text": "Sea lion on South Plaza Island"
+          },
+          {
+            "id": "south-plaza-sec-2",
+            "local_path": "public/images/tours/south-plaza-island/secondary-2.webp",
+            "alt_text": "Yellow land iguanas"
+          },
+          {
+            "id": "south-plaza-sec-3",
+            "local_path": "public/images/tours/south-plaza-island/secondary-3.webp",
+            "alt_text": "Galápagos hybrid iguana"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "South Plaza island tour",
+          "hybrid iguanas Galápagos",
+          "land iguanas",
+          "Galápagos wildlife"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/south-plaza-island",
+        "meta_description": "Visit South Plaza Island to see unique hybrid iguanas, sea lion colonies, and cliff-edge viewpoints. From $230."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/south-plaza-island",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.95,
+        "image_count": 5,
+        "verified": true
+      }
+    },
+    {
+      "id": "los-tuneles-isabela",
+      "title": "Los Túneles Cabo Rosa Tour",
+      "island": "Isabela",
+      "destination": "Los Túneles, Cabo Rosa",
+      "price": 187,
+      "currency": "USD",
+      "duration": "Half Day",
+      "durationHours": "5-6",
+      "departureTime": "7:30 AM or 11:00 AM",
+      "departurePoint": "Puerto Villamil, Isabela Island",
+      "groupSize": {
+        "min": 10,
+        "max": 12,
+        "typical": 11
+      },
+      "activities": {
+        "hiking": 20,
+        "snorkeling": 80,
+        "kayaking": 0
+      },
+      "description": "On this tour to Los Túneles Cabo Rosa you can see blue-footed boobies, frigate birds, marine iguanas, sea lions, underwater seahorses, sea turtles, and penguins. The volcanic lava formations span 800 meters with exceptionally calm waters.",
+      "descriptionLength": 240,
+      "highlights": [
+        "800-meter volcanic lava tunnel formations",
+        "Underwater seahorse sightings",
+        "Roca Unión seabird observation",
+        "El Finado primary snorkeling site",
+        "Calm waters ideal for snorkeling"
+      ],
+      "whatIncluded": [
+        "Transfer to meeting point",
+        "Bilingual certified guide",
+        "Box lunch with snacks",
+        "Wetsuit rental",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera/GoPro",
+        "Water bottle"
+      ],
+      "difficulty": "easy",
+      "physicalRating": 2,
+      "wildlife": [
+        "Blue-footed boobies",
+        "Frigatebirds",
+        "Sea lions",
+        "Seahorses",
+        "Sea turtles",
+        "Whitetip sharks",
+        "Blacktip sharks",
+        "Rays",
+        "Nazca boobies",
+        "Pelicans",
+        "Parrotfish",
+        "Stingrays"
+      ],
+      "images": {
+        "main": {
+          "id": "los-tuneles-main",
+          "source_url": "https://www.daytoursgalapagos.com/los-tuneles-pictures/los-tuneles-isabela-island-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Los Túneles volcanic lava formations at Isabela Island",
+          "local_path": "public/images/tours/los-tuneles-isabela/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "los-tuneles-sec-1",
+            "local_path": "public/images/tours/los-tuneles-isabela/secondary-1.webp",
+            "alt_text": "Roca Unión rock formation"
+          },
+          {
+            "id": "los-tuneles-sec-2",
+            "local_path": "public/images/tours/los-tuneles-isabela/secondary-2.webp",
+            "alt_text": "Snorkeling at El Finado"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Los Túneles tour",
+          "Isabela snorkeling",
+          "lava tunnels Galápagos",
+          "seahorses Galápagos"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/los-tuneles-isabela",
+        "meta_description": "Snorkel through volcanic lava tunnels at Los Túneles on Isabela Island. See seahorses, sharks, and blue-footed boobies. $187."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/lava-tunnels-isabela",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.93,
+        "image_count": 3,
+        "verified": true
+      }
+    },
+    {
+      "id": "sierra-negra-volcano",
+      "title": "Sierra Negra Volcano Tour",
+      "island": "Isabela",
+      "destination": "Sierra Negra Volcano",
+      "price": 77,
+      "currency": "USD",
+      "duration": "Half Day",
+      "durationHours": "5",
+      "departureTime": "7:20 AM",
+      "departurePoint": "Puerto Villamil, Isabela Island",
+      "groupSize": {
+        "min": 4,
+        "max": 16,
+        "typical": 10
+      },
+      "activities": {
+        "hiking": 100,
+        "snorkeling": 0,
+        "kayaking": 0
+      },
+      "description": "Hiking excursion to one of the Galápagos' most active volcanoes. 16km trek across the 10-kilometer diameter caldera with fumaroles, lava formations, and panoramic views of Santiago, Pinzón, and Fernandina Islands. Last erupted June 2018.",
+      "descriptionLength": 220,
+      "highlights": [
+        "10km diameter volcanic caldera",
+        "Active fumaroles and lava landscape",
+        "Panoramic views of multiple islands",
+        "Chico volcano exploration",
+        "1,124m elevation summit",
+        "535,000-year-old volcano"
+      ],
+      "whatIncluded": [
+        "Certified bilingual guide",
+        "Snacks during hike"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Hydrating beverages",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Extra water",
+        "Hiking shoes",
+        "Rain jacket",
+        "Camera",
+        "Hat",
+        "Sunscreen"
+      ],
+      "difficulty": "hard",
+      "physicalRating": 4,
+      "wildlife": [
+        "Finches",
+        "Endemic flora"
+      ],
+      "images": {
+        "main": {
+          "id": "sierra-negra-main",
+          "source_url": "https://www.daytoursgalapagos.com/sierra-negra-pictures/sierra-negra-volcano-isabela-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Sierra Negra volcano caldera on Isabela Island",
+          "local_path": "public/images/tours/sierra-negra-volcano/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": []
+      },
+      "seo": {
+        "keywords": [
+          "Sierra Negra volcano",
+          "Isabela hiking",
+          "Galápagos volcano tour",
+          "caldera hike"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/sierra-negra-volcano",
+        "meta_description": "Hike the massive Sierra Negra volcano caldera on Isabela Island. 16km trek with fumaroles and island views. Only $77."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/sierra-negra-volcano",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.9,
+        "image_count": 1,
+        "verified": true
+      }
+    },
+    {
+      "id": "sierra-negra-sulfur-mines",
+      "title": "Sierra Negra Volcano Sulfur Mines Tour",
+      "island": "Isabela",
+      "destination": "Sierra Negra Sulfur Mines",
+      "price": 110,
+      "currency": "USD",
+      "duration": "Half Day",
+      "durationHours": "5",
+      "departureTime": "7:20 AM",
+      "departurePoint": "Puerto Villamil, Isabela Island",
+      "groupSize": {
+        "min": 4,
+        "max": 16,
+        "typical": 10
+      },
+      "activities": {
+        "hiking": 100,
+        "snorkeling": 0,
+        "kayaking": 0
+      },
+      "description": "Guided hiking expedition to the sulfur mines on Isabela Island's Sierra Negra volcano. 6km total route with 3.5km descent taking 2-3 hours. Features fumaroles, active sulfur mines, endemic flora, and panoramic volcanic views.",
+      "descriptionLength": 210,
+      "highlights": [
+        "Active sulfur mines exploration",
+        "10km diameter volcanic crater",
+        "Fumaroles and geological education",
+        "Endemic flora and finches",
+        "Optional horse rental ($80) or bicycle ($60)"
+      ],
+      "whatIncluded": [
+        "Certified bilingual guide",
+        "Transportation to trailhead",
+        "Snacks"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Hydrating beverages",
+        "Horse rental ($80)",
+        "Bicycle ($60)",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Extra water",
+        "Hiking shoes",
+        "Camera",
+        "Hat",
+        "Rain jacket"
+      ],
+      "difficulty": "hard",
+      "physicalRating": 4,
+      "wildlife": [
+        "Finches",
+        "Endemic flora"
+      ],
+      "images": {
+        "main": {
+          "id": "sulfur-mines-main",
+          "source_url": "https://www.daytoursgalapagos.com/minas-azufre-fotos/sulfur-mines-sierra-negra-volcano-isabela-island-galapagos-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Sulfur mines at Sierra Negra volcano on Isabela Island",
+          "local_path": "public/images/tours/sierra-negra-sulfur-mines/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "sulfur-sec-1",
+            "local_path": "public/images/tours/sierra-negra-sulfur-mines/secondary-1.webp",
+            "alt_text": "Trail to the sulfur mines"
+          },
+          {
+            "id": "sulfur-sec-2",
+            "local_path": "public/images/tours/sierra-negra-sulfur-mines/secondary-2.webp",
+            "alt_text": "Person exploring sulfur mines"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Sierra Negra sulfur mines",
+          "Isabela volcano hike",
+          "Galápagos geology tour"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/sierra-negra-sulfur-mines",
+        "meta_description": "Hike to the sulfur mines of Sierra Negra volcano on Isabela Island. Active fumaroles and volcanic geology. $110."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/sierra-negra-volcano-sulfur-mines",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.92,
+        "image_count": 3,
+        "verified": true
+      }
+    },
+    {
+      "id": "kayak-tintoreras",
+      "title": "Kayak Tour Tintoreras Islet",
+      "island": "Isabela",
+      "destination": "Tintoreras Islet",
+      "price": 75,
+      "currency": "USD",
+      "duration": "Half Day",
+      "durationHours": "1.5-2",
+      "departureTime": "10:30 AM, 12:30 PM, or 3:00 PM",
+      "departurePoint": "Puerto Villamil, Isabela Island",
+      "groupSize": {
+        "min": 2,
+        "max": 10,
+        "typical": 6
+      },
+      "activities": {
+        "hiking": 0,
+        "snorkeling": 0,
+        "kayaking": 100
+      },
+      "description": "Guided kayaking expedition exploring the 12.4-hectare Tintoreras Islet, a protected area south of Puerto Villamil bay. Paddle around the islet encountering penguins, marine iguanas, blue-footed boobies, sea lions, sea turtles, and manta rays.",
+      "descriptionLength": 210,
+      "highlights": [
+        "100% kayak/paddleboard experience",
+        "Galápagos penguin sightings from water level",
+        "Circumnavigate the protected islet",
+        "Choice of kayak or paddleboard",
+        "Marine iguana and sea lion encounters"
+      ],
+      "whatIncluded": [
+        "Hotel transfer to meeting point",
+        "Professional instructor",
+        "Kayak or paddleboard equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Waterproof camera",
+        "Water bottle"
+      ],
+      "difficulty": "easy",
+      "physicalRating": 2,
+      "wildlife": [
+        "Galápagos penguins",
+        "Marine iguanas",
+        "Blue-footed boobies",
+        "Sea lions",
+        "Sea turtles",
+        "Manta rays",
+        "Blue sharks",
+        "Tropical fish",
+        "Frigatebirds",
+        "Pelicans"
+      ],
+      "images": {
+        "main": {
+          "id": "kayak-main",
+          "source_url": "https://www.daytoursgalapagos.com/kayak-pictures/kayak-isabela-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Kayaking near Tintoreras Islet with volcanic landscape",
+          "local_path": "public/images/tours/kayak-tintoreras/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "kayak-sec-1",
+            "local_path": "public/images/tours/kayak-tintoreras/secondary-1.webp",
+            "alt_text": "Kayaking with Galápagos penguins"
+          },
+          {
+            "id": "kayak-sec-2",
+            "local_path": "public/images/tours/kayak-tintoreras/secondary-2.webp",
+            "alt_text": "Kayakers with sea lion"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "kayak Galápagos",
+          "Tintoreras Isabela",
+          "paddleboard Galápagos",
+          "kayak with penguins"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/kayak-tintoreras",
+        "meta_description": "Kayak around Tintoreras Islet on Isabela Island. See penguins, sea lions, and marine iguanas from water level. Only $75."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/kayak-tintorera-islet-isabela-island",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.92,
+        "image_count": 3,
+        "verified": true
+      }
+    },
+    {
+      "id": "360-san-cristobal",
+      "title": "Tour 360° San Cristóbal",
+      "island": "San Cristóbal",
+      "destination": "Full circumnavigation of San Cristóbal Island",
+      "price": 190,
+      "priceMax": 264,
+      "currency": "USD",
+      "priceTiers": {
+        "economic": 190,
+        "standard": 242,
+        "superior": 264
+      },
+      "duration": "Full Day",
+      "durationHours": "8",
+      "departureTime": "7:30 AM",
+      "departurePoint": "Puerto Baquerizo Moreno, San Cristóbal Island",
+      "groupSize": {
+        "min": 8,
+        "max": 12,
+        "typical": 10
+      },
+      "activities": {
+        "hiking": 10,
+        "snorkeling": 90,
+        "kayaking": 0
+      },
+      "description": "Full circumnavigation of San Cristóbal Island with extensive wildlife viewing and water activities. Stops at Kicker Rock, Cerro Brujo, Bahía Sardina, Punta Pitt (experiential fishing), and Bahía Rosa Blanca. Requires 2-night stay on San Cristóbal.",
+      "descriptionLength": 250,
+      "highlights": [
+        "Full island circumnavigation",
+        "Kicker Rock snorkeling",
+        "Cerro Brujo scenic hiking",
+        "Bahía Sardina beach relaxation",
+        "Experiential fishing at Punta Pitt",
+        "Bahía Rosa Blanca final snorkeling"
+      ],
+      "whatIncluded": [
+        "Certified bilingual guide",
+        "Lunch and snacks",
+        "Shorty wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera",
+        "Water bottle",
+        "Sea sickness pills"
+      ],
+      "difficulty": "moderate",
+      "physicalRating": 3,
+      "wildlife": [
+        "Blue-footed boobies",
+        "Hammerhead sharks",
+        "Whitetip sharks",
+        "Blacktip sharks",
+        "Rays",
+        "Sea turtles",
+        "Sea lions",
+        "Tropical fish",
+        "Frigatebirds",
+        "Dolphins",
+        "Marine iguanas"
+      ],
+      "images": {
+        "main": {
+          "id": "360-cristobal-main",
+          "source_url": "https://www.daytoursgalapagos.com/360-cristobal-pictures/cerro-brujo-aereo-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Aerial view of Cerro Brujo beach on San Cristóbal Island",
+          "local_path": "public/images/tours/360-san-cristobal/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "360-sec-1",
+            "local_path": "public/images/tours/360-san-cristobal/secondary-1.webp",
+            "alt_text": "Kicker Rock from the water"
+          },
+          {
+            "id": "360-sec-2",
+            "local_path": "public/images/tours/360-san-cristobal/secondary-2.webp",
+            "alt_text": "Hammerhead shark underwater"
+          },
+          {
+            "id": "360-sec-3",
+            "local_path": "public/images/tours/360-san-cristobal/secondary-3.webp",
+            "alt_text": "Bahía Sardina beach"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "360 San Cristóbal tour",
+          "Galápagos island circumnavigation",
+          "Kicker Rock",
+          "Cerro Brujo"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/360-san-cristobal",
+        "meta_description": "Full 360° circumnavigation of San Cristóbal Island. Snorkel Kicker Rock, see hammerhead sharks, visit 5 sites. From $190."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/360-cristobal",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.96,
+        "image_count": 5,
+        "verified": true
+      }
+    },
+    {
+      "id": "kicker-rock",
+      "title": "Kicker Rock (León Dormido) Tour",
+      "island": "San Cristóbal",
+      "destination": "Kicker Rock",
+      "price": 160,
+      "priceMax": 237,
+      "currency": "USD",
+      "priceTiers": {
+        "economic": 160,
+        "standard": 215,
+        "superior": 237
+      },
+      "duration": "Full Day",
+      "durationHours": "6",
+      "departureTime": "7:30 AM",
+      "departurePoint": "Puerto Baquerizo Moreno, San Cristóbal Island",
+      "groupSize": {
+        "min": 8,
+        "max": 12,
+        "typical": 10
+      },
+      "activities": {
+        "hiking": 20,
+        "snorkeling": 80,
+        "kayaking": 0
+      },
+      "description": "Excursion to Kicker Rock (León Dormido), an eroded volcanic tuff formation standing 144 meters tall. One of the best snorkeling spots in the Galápagos with hammerhead sharks, Galápagos sharks, sea turtles, and rays.",
+      "descriptionLength": 220,
+      "highlights": [
+        "144-meter volcanic tuff formation",
+        "Best snorkeling in the Galápagos",
+        "Hammerhead shark sightings",
+        "Beach rest at El Manglesito or Cerro Brujo",
+        "Galápagos shark encounters"
+      ],
+      "whatIncluded": [
+        "Certified bilingual guide",
+        "Lunch and snacks",
+        "Shorty wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Photos/videos",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera",
+        "Water bottle"
+      ],
+      "difficulty": "moderate",
+      "physicalRating": 3,
+      "wildlife": [
+        "Hammerhead sharks",
+        "Galápagos sharks",
+        "Sea turtles",
+        "Rays",
+        "Tropical fish",
+        "Blue-footed boobies",
+        "Frigatebirds",
+        "Stingrays",
+        "Sea lions"
+      ],
+      "images": {
+        "main": {
+          "id": "kicker-rock-main",
+          "source_url": "https://www.daytoursgalapagos.com/leon-dormido-pictures/kicker-rock-cristobal-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Kicker Rock (León Dormido) towering volcanic formation in the ocean",
+          "local_path": "public/images/tours/kicker-rock/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "kicker-sec-1",
+            "local_path": "public/images/tours/kicker-rock/secondary-1.webp",
+            "alt_text": "Snorkeling at Kicker Rock"
+          },
+          {
+            "id": "kicker-sec-2",
+            "local_path": "public/images/tours/kicker-rock/secondary-2.webp",
+            "alt_text": "Sea turtle at Kicker Rock"
+          },
+          {
+            "id": "kicker-sec-3",
+            "local_path": "public/images/tours/kicker-rock/secondary-3.webp",
+            "alt_text": "Galápagos shark"
+          },
+          {
+            "id": "kicker-sec-4",
+            "local_path": "public/images/tours/kicker-rock/secondary-4.webp",
+            "alt_text": "Hammerhead sharks"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Kicker Rock tour",
+          "León Dormido snorkeling",
+          "hammerhead sharks Galápagos",
+          "San Cristóbal snorkeling"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/kicker-rock",
+        "meta_description": "Snorkel at Kicker Rock, a 144m volcanic formation. Swim with hammerhead sharks and Galápagos sharks. From $160."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/kicker-rock",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.96,
+        "image_count": 5,
+        "verified": true
+      }
+    },
+    {
+      "id": "el-junco-lagoon",
+      "title": "El Junco Lagoon Highland Tour",
+      "island": "San Cristóbal",
+      "destination": "El Junco Lagoon, David Rodriguez Breeding Center, Puerto Chino",
+      "price": 149,
+      "currency": "USD",
+      "priceTiers": {
+        "1_person": 149,
+        "2_people": 232,
+        "3_people": 348,
+        "4_people": 464
+      },
+      "duration": "Half Day",
+      "durationHours": "4",
+      "departureTime": "8:00 AM, 10:00 AM, or 2:00 PM",
+      "departurePoint": "Puerto Baquerizo Moreno, San Cristóbal Island",
+      "groupSize": {
+        "min": 1,
+        "max": 20,
+        "typical": 8
+      },
+      "activities": {
+        "hiking": 90,
+        "snorkeling": 0,
+        "kayaking": 0
+      },
+      "description": "Half-day highland tour visiting El Junco Lagoon (volcanic origin, 270m diameter, 6m depth), the David Rodriguez Tortoise Breeding Center, and Puerto Chino Beach. 2km path through colorful endemic vegetation.",
+      "descriptionLength": 210,
+      "highlights": [
+        "El Junco volcanic lagoon (270m diameter)",
+        "David Rodriguez Tortoise Breeding Center",
+        "Puerto Chino Beach with sea lions",
+        "2km trail through endemic vegetation",
+        "Miconia and Opuntia endemic plants"
+      ],
+      "whatIncluded": [
+        "Shared taxi transportation",
+        "Breeding Center entrance tickets",
+        "Transfer to meeting point",
+        "Certified bilingual guide"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Water",
+        "Camera",
+        "Comfortable hiking shoes",
+        "Rain jacket"
+      ],
+      "difficulty": "easy",
+      "physicalRating": 2,
+      "wildlife": [
+        "Frigatebirds",
+        "Finches",
+        "Giant tortoises",
+        "Sea lions",
+        "Endemic flora"
+      ],
+      "images": {
+        "main": {
+          "id": "el-junco-main",
+          "source_url": "https://www.daytoursgalapagos.com/el-junco-pictures/el-junco-lagoon-san-cristobal-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "El Junco volcanic lagoon surrounded by green vegetation on San Cristóbal",
+          "local_path": "public/images/tours/el-junco-lagoon/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "el-junco-sec-1",
+            "local_path": "public/images/tours/el-junco-lagoon/secondary-1.webp",
+            "alt_text": "Giant tortoises at breeding center"
+          },
+          {
+            "id": "el-junco-sec-2",
+            "local_path": "public/images/tours/el-junco-lagoon/secondary-2.webp",
+            "alt_text": "Puerto Chino Beach"
+          },
+          {
+            "id": "el-junco-sec-3",
+            "local_path": "public/images/tours/el-junco-lagoon/secondary-3.webp",
+            "alt_text": "Sea lions at Puerto Chino"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "El Junco Lagoon",
+          "San Cristóbal highland tour",
+          "tortoise breeding center",
+          "Puerto Chino beach"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/el-junco-lagoon",
+        "meta_description": "Visit El Junco volcanic lagoon, tortoise breeding center, and Puerto Chino Beach. Half-day highland tour from $149."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/el-junco-lagoon",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.94,
+        "image_count": 4,
+        "verified": true
+      }
+    },
+    {
+      "id": "espanola-island",
+      "title": "Española Island Tour",
+      "island": "San Cristóbal",
+      "destination": "Española Island",
+      "price": 320,
+      "priceMax": 435,
+      "currency": "USD",
+      "priceTiers": {
+        "standard": 320,
+        "superior": 363,
+        "firstClass": 435
+      },
+      "duration": "Full Day",
+      "durationHours": "7-8",
+      "departureTime": "7:20 AM",
+      "departurePoint": "Puerto Baquerizo Moreno (Acuario pier), San Cristóbal Island",
+      "groupSize": {
+        "min": 8,
+        "max": 12,
+        "typical": 10
+      },
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      },
+      "description": "Guided excursion to Española Island, one of the archipelago's oldest formations spanning 60km. Home to the waved albatross (3m wingspan, April-December), three booby species, Galápagos hawks, and distinctive red marine iguanas. Requires 2-night stay on San Cristóbal.",
+      "descriptionLength": 260,
+      "highlights": [
+        "Waved albatrosses (Apr-Dec, world's only nesting site)",
+        "Three booby species on one island",
+        "Galápagos hawk sightings",
+        "Distinctive red marine iguanas",
+        "Gardner Islet snorkeling",
+        "Punta Suárez wildlife walk"
+      ],
+      "whatIncluded": [
+        "Certified bilingual guide",
+        "Lunch and snacks",
+        "Shorty wetsuit",
+        "Snorkeling gear"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sunscreen",
+        "Camera",
+        "Binoculars",
+        "Comfortable shoes",
+        "Water bottle"
+      ],
+      "difficulty": "moderate",
+      "physicalRating": 3,
+      "wildlife": [
+        "Waved albatrosses",
+        "Blue-footed boobies",
+        "Nazca boobies",
+        "Galápagos hawks",
+        "Marine iguanas (red)",
+        "Mockingbirds",
+        "Pelicans",
+        "Sea lions",
+        "Lava lizards"
+      ],
+      "images": {
+        "main": {
+          "id": "espanola-main",
+          "source_url": "https://www.daytoursgalapagos.com/espanola-pictures/albatrosses-on-espanola-island-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Waved albatrosses on Española Island",
+          "local_path": "public/images/tours/espanola-island/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "espanola-sec-1",
+            "local_path": "public/images/tours/espanola-island/secondary-1.webp",
+            "alt_text": "Waved albatross with open wings"
+          },
+          {
+            "id": "espanola-sec-2",
+            "local_path": "public/images/tours/espanola-island/secondary-2.webp",
+            "alt_text": "Blue-footed booby on rock"
+          },
+          {
+            "id": "espanola-sec-3",
+            "local_path": "public/images/tours/espanola-island/secondary-3.webp",
+            "alt_text": "Nazca booby"
+          },
+          {
+            "id": "espanola-sec-4",
+            "local_path": "public/images/tours/espanola-island/secondary-4.webp",
+            "alt_text": "Galápagos hawk"
+          },
+          {
+            "id": "espanola-sec-5",
+            "local_path": "public/images/tours/espanola-island/secondary-5.webp",
+            "alt_text": "Red marine iguanas on rock"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Española island tour",
+          "waved albatross Galápagos",
+          "Galápagos hawk",
+          "red marine iguanas"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/espanola-island",
+        "meta_description": "Visit Española Island, the only nesting site for waved albatrosses. See hawks, red iguanas, and 3 booby species. From $320."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/espanola-island",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.97,
+        "image_count": 6,
+        "verified": true
+      }
+    },
+    {
+      "id": "lobos-island",
+      "title": "Lobos Island Tour",
+      "island": "San Cristóbal",
+      "destination": "Lobos Island",
+      "price": 173,
+      "priceMax": 184,
+      "currency": "USD",
+      "priceTiers": {
+        "standard": 173,
+        "superior": 184
+      },
+      "duration": "Half Day",
+      "durationHours": "4",
+      "departureTime": "8:00 AM or 1:00 PM",
+      "departurePoint": "Puerto Baquerizo Moreno, San Cristóbal Island",
+      "groupSize": {
+        "min": 8,
+        "max": 12,
+        "typical": 10
+      },
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      },
+      "description": "Half-day excursion to a small islet minutes from San Cristóbal Island featuring wildlife observation and snorkeling. Walk volcanic rock trails to see blue-footed boobies, frigatebirds, and sea lions up close.",
+      "descriptionLength": 190,
+      "highlights": [
+        "Minutes from San Cristóbal",
+        "Blue-footed booby nesting area",
+        "Sea lion colony",
+        "Quick half-day option"
+      ],
+      "whatIncluded": [
+        "Certified bilingual guide",
+        "Lunch and snacks",
+        "Shorty wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Hiking shoes",
+        "Walking stick",
+        "Sunscreen",
+        "Hat",
+        "Sunglasses",
+        "Camera"
+      ],
+      "difficulty": "moderate",
+      "physicalRating": 3,
+      "wildlife": [
+        "Blue-footed boobies",
+        "Frigatebirds",
+        "Pelicans",
+        "Lava lizards",
+        "Sea lions"
+      ],
+      "images": {
+        "main": {
+          "id": "lobos-main",
+          "source_url": "https://www.daytoursgalapagos.com/isla-lobos-pictures/lobos-island-san-cristobal-galapagos-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Lobos Island coastline near San Cristóbal",
+          "local_path": "public/images/tours/lobos-island/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "lobos-sec-1",
+            "local_path": "public/images/tours/lobos-island/secondary-1.webp",
+            "alt_text": "Sea lion on Lobos Island"
+          },
+          {
+            "id": "lobos-sec-2",
+            "local_path": "public/images/tours/lobos-island/secondary-2.webp",
+            "alt_text": "Blue-footed boobies on Lobos"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Lobos Island tour",
+          "San Cristóbal half day tour",
+          "blue-footed boobies",
+          "sea lions"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/lobos-island",
+        "meta_description": "Half-day tour to Lobos Island near San Cristóbal. See blue-footed boobies, frigatebirds, and sea lions. From $173."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/lobos-island",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.92,
+        "image_count": 3,
+        "verified": true
+      }
+    },
+    {
+      "id": "punta-pitt",
+      "title": "Punta Pitt Tour",
+      "island": "San Cristóbal",
+      "destination": "Punta Pitt",
+      "price": 275,
+      "priceMax": 330,
+      "currency": "USD",
+      "priceTiers": {
+        "standard": 275,
+        "superior": 330
+      },
+      "duration": "Full Day",
+      "durationHours": "7-8",
+      "departureTime": "7:20 AM",
+      "departurePoint": "Puerto Baquerizo Moreno, San Cristóbal Island",
+      "groupSize": {
+        "min": 8,
+        "max": 12,
+        "typical": 10
+      },
+      "activities": {
+        "hiking": 80,
+        "snorkeling": 20,
+        "kayaking": 0
+      },
+      "description": "Explore Punta Pitt on San Cristóbal Island's eastern side, featuring all three booby species: blue-footed, red-footed, and Nazca boobies, plus frigatebirds. Includes a challenging 2-hour summit hike with no established trail and snorkeling at Punta Pitt Islet.",
+      "descriptionLength": 240,
+      "highlights": [
+        "All three booby species in one location",
+        "Red-footed boobies (rare elsewhere)",
+        "2-hour summit hike (no trail, rock scrambling)",
+        "Kicker Rock viewing during sail",
+        "Cerro Brujo lava/tuff formations",
+        "Wet beach landing"
+      ],
+      "whatIncluded": [
+        "Certified bilingual guide",
+        "Lunch and snacks",
+        "Shorty wetsuit",
+        "Snorkeling equipment"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Sturdy hiking shoes",
+        "Binoculars",
+        "Camera",
+        "Water bottle",
+        "Sunscreen"
+      ],
+      "difficulty": "hard",
+      "physicalRating": 4,
+      "wildlife": [
+        "Blue-footed boobies",
+        "Red-footed boobies",
+        "Nazca boobies",
+        "Frigatebirds",
+        "Sea lions",
+        "Seagulls",
+        "Finches"
+      ],
+      "images": {
+        "main": {
+          "id": "punta-pitt-main",
+          "source_url": "https://www.daytoursgalapagos.com/punta-pitt-pictures/punta-pitt-san-cristobal-island-galapagos-4.jpg",
+          "source_site": "grupo-galapagos",
+          "alt_text": "Punta Pitt landscape on eastern San Cristóbal Island",
+          "local_path": "public/images/tours/punta-pitt/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": [
+          {
+            "id": "punta-pitt-sec-1",
+            "local_path": "public/images/tours/punta-pitt/secondary-1.webp",
+            "alt_text": "Blue-footed booby at Punta Pitt"
+          },
+          {
+            "id": "punta-pitt-sec-2",
+            "local_path": "public/images/tours/punta-pitt/secondary-2.webp",
+            "alt_text": "Red-footed booby at Punta Pitt"
+          },
+          {
+            "id": "punta-pitt-sec-3",
+            "local_path": "public/images/tours/punta-pitt/secondary-3.webp",
+            "alt_text": "Nazca booby on a rock"
+          },
+          {
+            "id": "punta-pitt-sec-4",
+            "local_path": "public/images/tours/punta-pitt/secondary-4.webp",
+            "alt_text": "Sea lion at Punta Pitt beach"
+          }
+        ]
+      },
+      "seo": {
+        "keywords": [
+          "Punta Pitt tour",
+          "three boobies Galápagos",
+          "red-footed booby",
+          "San Cristóbal hiking"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/punta-pitt",
+        "meta_description": "See all three booby species at Punta Pitt, including rare red-footed boobies. Challenging summit hike. From $275."
+      },
+      "metadata": {
+        "source_sites": [
+          "grupo-galapagos"
+        ],
+        "source_url": "https://www.daytoursgalapagos.com/tour-punta-pitt",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.95,
+        "image_count": 5,
+        "verified": true
+      }
+    },
+    {
+      "id": "diving-gordon-rocks",
+      "title": "Diving Tour — Gordon Rocks",
+      "island": "Santa Cruz",
+      "destination": "Gordon Rocks",
+      "price": 285,
+      "currency": "USD",
+      "duration": "Full Day",
+      "durationHours": "6-7",
+      "departureTime": "7:00 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 4,
+        "max": 12,
+        "typical": 8
+      },
+      "activities": {
+        "hiking": 0,
+        "snorkeling": 0,
+        "kayaking": 0,
+        "diving": 100
+      },
+      "description": "Dive at Gordon Rocks, an eroded crater and one of the favorite sites for experienced divers in the Galápagos. Encounter schools of hammerhead sharks, whitetip reef sharks, sea turtles, and rays in dramatic underwater landscapes.",
+      "descriptionLength": 230,
+      "highlights": [
+        "Eroded volcanic crater dive site",
+        "Schools of hammerhead sharks",
+        "Whitetip reef shark encounters",
+        "Sea turtles and ray sightings",
+        "Dramatic underwater volcanic landscape"
+      ],
+      "whatIncluded": [
+        "Dive equipment",
+        "Certified dive guide",
+        "2 tank dives",
+        "Lunch and snacks"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips",
+        "Dive certification course"
+      ],
+      "whatToBring": [
+        "Dive certification card",
+        "Logbook",
+        "Camera",
+        "Towel"
+      ],
+      "difficulty": "hard",
+      "physicalRating": 4,
+      "wildlife": [
+        "Hammerhead sharks",
+        "Whitetip reef sharks",
+        "Sea turtles",
+        "Rays",
+        "Tropical fish"
+      ],
+      "images": {
+        "main": {
+          "id": "gordon-rocks-main",
+          "source_url": "https://www.galapagosdivingdaytrips.com/imagenes/school-of-hammerhead-sharks-4.webp",
+          "source_site": "galapagos-diving",
+          "alt_text": "School of hammerhead sharks at Gordon Rocks dive site",
+          "local_path": "public/images/tours/diving-gordon-rocks/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": []
+      },
+      "seo": {
+        "keywords": [
+          "Gordon Rocks diving",
+          "Galápagos scuba diving",
+          "hammerhead sharks diving",
+          "Galápagos dive tour"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/diving-gordon-rocks",
+        "meta_description": "Dive at Gordon Rocks, the top dive site in the Galápagos. Encounter hammerhead sharks, reef sharks, and sea turtles. $285."
+      },
+      "metadata": {
+        "source_sites": [
+          "galapagos-diving"
+        ],
+        "source_url": "https://www.galapagosdivingdaytrips.com/dive-sites-from-santa-cruz",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.85,
+        "image_count": 1,
+        "verified": true
+      }
+    },
+    {
+      "id": "diving-beginners",
+      "title": "Diving Tour for Beginners",
+      "island": "Santa Cruz",
+      "destination": "Santa Cruz coastal dive sites",
+      "price": 295,
+      "currency": "USD",
+      "duration": "Full Day",
+      "durationHours": "5-6",
+      "departureTime": "8:00 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 2,
+        "max": 8,
+        "typical": 4
+      },
+      "activities": {
+        "hiking": 0,
+        "snorkeling": 0,
+        "kayaking": 0,
+        "diving": 100
+      },
+      "description": "Dive for the first time and enjoy what the Galápagos Islands have in their crystal clear waters. No certification needed — professional instruction included. See colorful fish, sharks, manta rays, and sea turtles on a guided intro dive.",
+      "descriptionLength": 220,
+      "highlights": [
+        "No dive certification required",
+        "Professional instruction included",
+        "Crystal-clear Galápagos waters",
+        "Colorful reef fish and marine life",
+        "Safe, guided experience for first-timers"
+      ],
+      "whatIncluded": [
+        "Full dive instruction",
+        "Dive equipment",
+        "Certified instructor",
+        "Lunch and snacks"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips",
+        "Underwater photos"
+      ],
+      "whatToBring": [
+        "Swimsuit",
+        "Towel",
+        "Camera",
+        "Sunscreen"
+      ],
+      "difficulty": "easy",
+      "physicalRating": 2,
+      "wildlife": [
+        "Colorful reef fish",
+        "Sharks",
+        "Manta rays",
+        "Sea turtles"
+      ],
+      "images": {
+        "main": {
+          "id": "diving-beginners-main",
+          "source_url": "https://www.galapagosdivingdaytrips.com/imagenes/diving-for-beginners-4.webp",
+          "source_site": "galapagos-diving",
+          "alt_text": "Beginner diver exploring Galápagos underwater world",
+          "local_path": "public/images/tours/diving-beginners/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": []
+      },
+      "seo": {
+        "keywords": [
+          "beginner diving Galápagos",
+          "first time scuba Galápagos",
+          "intro dive Galápagos",
+          "learn to dive"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/diving-beginners",
+        "meta_description": "Try scuba diving in the Galápagos — no certification needed! Professional instruction included. See sharks, rays, and turtles. $295."
+      },
+      "metadata": {
+        "source_sites": [
+          "galapagos-diving"
+        ],
+        "source_url": "https://www.galapagosdivingdaytrips.com/dive-sites-from-santa-cruz",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.82,
+        "image_count": 1,
+        "verified": true
+      }
+    },
+    {
+      "id": "diving-north-seymour",
+      "title": "Diving Tour — North Seymour Channel",
+      "island": "Santa Cruz",
+      "destination": "North Seymour Channel",
+      "price": 285,
+      "currency": "USD",
+      "duration": "Full Day",
+      "durationHours": "6-7",
+      "departureTime": "7:00 AM",
+      "departurePoint": "Puerto Ayora, Santa Cruz Island",
+      "groupSize": {
+        "min": 4,
+        "max": 12,
+        "typical": 8
+      },
+      "activities": {
+        "hiking": 0,
+        "snorkeling": 0,
+        "kayaking": 0,
+        "diving": 100
+      },
+      "description": "Dive in the North Seymour Channel with gradual steps reaching the reef and its sandy bottom. Encounter whitetip sharks, sea turtles, hammerhead sharks, and rays. Often combined with Mosquera Islet or Daphne Island.",
+      "descriptionLength": 210,
+      "highlights": [
+        "Channel dive with reef and sandy bottom",
+        "Whitetip sharks on the reef",
+        "Hammerhead shark sightings",
+        "Often combined with Mosquera Islet",
+        "Garden eels and eagle rays"
+      ],
+      "whatIncluded": [
+        "Dive equipment",
+        "Certified dive guide",
+        "2 tank dives",
+        "Lunch and snacks"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Dive certification card",
+        "Logbook",
+        "Camera",
+        "Towel"
+      ],
+      "difficulty": "moderate",
+      "physicalRating": 3,
+      "wildlife": [
+        "Whitetip sharks",
+        "Hammerhead sharks",
+        "Sea turtles",
+        "Eagle rays",
+        "Golden cownose rays",
+        "Garden eels",
+        "Octopuses"
+      ],
+      "images": {
+        "main": {
+          "id": "diving-seymour-main",
+          "source_url": "https://www.galapagosdivingdaytrips.com/imagenes/whitetip-shark-4.webp",
+          "source_site": "galapagos-diving",
+          "alt_text": "Whitetip reef shark at North Seymour dive site",
+          "local_path": "public/images/tours/diving-north-seymour/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": []
+      },
+      "seo": {
+        "keywords": [
+          "North Seymour diving",
+          "Galápagos channel dive",
+          "whitetip shark dive",
+          "Mosquera Islet diving"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/diving-north-seymour",
+        "meta_description": "Dive the North Seymour Channel. See whitetip sharks, hammerheads, eagle rays, and sea turtles. $285."
+      },
+      "metadata": {
+        "source_sites": [
+          "galapagos-diving"
+        ],
+        "source_url": "https://www.galapagosdivingdaytrips.com/dive-sites-from-santa-cruz",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.83,
+        "image_count": 1,
+        "verified": true
+      }
+    },
+    {
+      "id": "diving-kicker-rock",
+      "title": "Diving Tour — Kicker Rock",
+      "island": "San Cristóbal",
+      "destination": "Kicker Rock (León Dormido)",
+      "price": 285,
+      "currency": "USD",
+      "duration": "Full Day",
+      "durationHours": "6-7",
+      "departureTime": "7:30 AM",
+      "departurePoint": "Puerto Baquerizo Moreno, San Cristóbal Island",
+      "groupSize": {
+        "min": 4,
+        "max": 12,
+        "typical": 8
+      },
+      "activities": {
+        "hiking": 0,
+        "snorkeling": 0,
+        "kayaking": 0,
+        "diving": 100
+      },
+      "description": "Scuba dive at Kicker Rock (León Dormido), the iconic 144m volcanic tuff formation rising from the ocean. Dive between the two rock formations encountering hammerhead sharks, sea lions, sea turtles, and schools of tropical fish.",
+      "descriptionLength": 230,
+      "highlights": [
+        "Dive at the iconic Kicker Rock formation",
+        "Hammerhead shark encounters",
+        "Dive between two massive rock walls",
+        "Sea lion underwater encounters",
+        "144m tall volcanic tuff formation"
+      ],
+      "whatIncluded": [
+        "Dive equipment",
+        "Certified dive guide",
+        "2 tank dives",
+        "Lunch and snacks"
+      ],
+      "whatNotIncluded": [
+        "Soft drinks",
+        "Tips"
+      ],
+      "whatToBring": [
+        "Dive certification card",
+        "Logbook",
+        "Camera",
+        "Towel"
+      ],
+      "difficulty": "moderate",
+      "physicalRating": 3,
+      "wildlife": [
+        "Hammerhead sharks",
+        "Sea lions",
+        "Sea turtles",
+        "Galápagos sharks",
+        "Tropical fish",
+        "Rays"
+      ],
+      "images": {
+        "main": {
+          "id": "diving-kicker-main",
+          "source_url": "https://www.galapagosdivingdaytrips.com/imagenes/leon-dormido-4.webp",
+          "source_site": "galapagos-diving",
+          "alt_text": "Kicker Rock dive site from the water",
+          "local_path": "public/images/tours/diving-kicker-rock/main.webp",
+          "formats": {
+            "webp_large": "main-large.webp (1200px)",
+            "webp_medium": "main-medium.webp (800px)",
+            "webp_small": "main-small.webp (400px)",
+            "jpg_fallback": "main.jpg"
+          }
+        },
+        "secondary": []
+      },
+      "seo": {
+        "keywords": [
+          "Kicker Rock diving",
+          "León Dormido scuba",
+          "Galápagos diving San Cristóbal",
+          "hammerhead shark dive"
+        ],
+        "schema_type": "TouristAttractionVisit",
+        "canonical_url": "https://galapagosbluetides.com/tours/diving-kicker-rock",
+        "meta_description": "Dive at the iconic Kicker Rock. Encounter hammerhead sharks, sea lions, and turtles between two massive rock walls. $285."
+      },
+      "metadata": {
+        "source_sites": [
+          "galapagos-diving"
+        ],
+        "source_url": "https://www.galapagosdivingdaytrips.com/diving-sites-from-san-cristobal",
+        "last_updated": "2026-06-18",
+        "data_completeness": 0.83,
+        "image_count": 1,
+        "verified": true
+      }
+    }
+  ],
+  "islands": [
+    {
+      "id": "santa-cruz",
+      "name": "Santa Cruz Island",
+      "location": "Central Galápagos",
+      "description": "The most populated island and main hub for Galápagos tourism. Home to Puerto Ayora, the Charles Darwin Research Station, and departure point for most day tours. Features diverse ecosystems from coastal to highland.",
+      "tours_count": 12,
+      "tour_ids": [
+        "bartolome-island",
+        "north-seymour-island",
+        "isabela-island",
+        "tour-180-santa-cruz",
+        "pinzon-island",
+        "santa-fe-island",
+        "bay-tour-santa-cruz",
+        "el-chato-reserve",
+        "south-plaza-island",
+        "diving-gordon-rocks",
+        "diving-beginners",
+        "diving-north-seymour"
+      ],
+      "images": {
+        "hero": "public/images/islands/santa-cruz.webp",
+        "alt_text": "Santa Cruz island coastline with Puerto Ayora"
+      }
+    },
+    {
+      "id": "isabela",
+      "name": "Isabela Island",
+      "location": "Western Galápagos",
+      "description": "The largest island in the Galápagos with 6 connected volcanoes. Home to diverse wildlife including penguins, flamingos, and giant tortoises. Puerto Villamil is the main town.",
+      "tours_count": 4,
+      "tour_ids": [
+        "los-tuneles-isabela",
+        "sierra-negra-volcano",
+        "sierra-negra-sulfur-mines",
+        "kayak-tintoreras"
+      ],
+      "images": {
+        "hero": "public/images/islands/isabela.webp",
+        "alt_text": "Isabela Island with volcanic landscape"
+      }
+    },
+    {
+      "id": "san-cristobal",
+      "name": "San Cristóbal Island",
+      "location": "Eastern Galápagos",
+      "description": "The easternmost inhabited island, home to Puerto Baquerizo Moreno (the capital). Known for Kicker Rock, sea lion colonies, and the only freshwater lake in the archipelago (El Junco).",
+      "tours_count": 7,
+      "tour_ids": [
+        "360-san-cristobal",
+        "kicker-rock",
+        "el-junco-lagoon",
+        "espanola-island",
+        "lobos-island",
+        "punta-pitt",
+        "diving-kicker-rock"
+      ],
+      "images": {
+        "hero": "public/images/islands/san-cristobal.webp",
+        "alt_text": "San Cristóbal island with sea lions on beach"
+      }
+    },
+    {
+      "id": "floreana",
+      "name": "Floreana Island",
+      "location": "Southern Galápagos",
+      "description": "A historically rich island with pirate caves, early German settlements, and incredible wildlife. Features the flamingo lagoon at Cormorant Point and rich marine life at Enderby Islet.",
+      "tours_count": 2,
+      "tour_ids": [
+        "cormorant-point-floreana",
+        "floreana-island"
+      ],
+      "images": {
+        "hero": "public/images/islands/floreana.webp",
+        "alt_text": "Floreana island coastline"
+      }
+    }
+  ],
+  "brand_data": {
+    "blue_tides": {
+      "company_name": "Blue Tides Galápagos",
+      "mission": "Crear experiencias únicas e inolvidables en las islas encantadas — Create unique and unforgettable experiences in the enchanted islands, while promoting sustainable tourism that preserves the region's natural heritage.",
+      "services": [
+        "Daily tours",
+        "Adventure tours",
+        "Diving tours",
+        "Multi-island ferry services",
+        "Luxury cruises",
+        "Equipment rentals (snorkeling, surfing, kayaking, bikes, wetsuits)",
+        "Certified guides",
+        "All-inclusive packages",
+        "Flight/hotel/tour bundles",
+        "Souvenirs"
+      ],
+      "contact": {
+        "phone": "+593 98 530 5530",
+        "email": "info@galapagosbluetides.com",
+        "address": "Av. Baltra y Tomás de Berlanga, Santa Cruz Island, Puerto Ayora, Galápagos, Ecuador",
+        "tourism_registration": "2091768056001.001.4011842"
+      },
+      "social_media": {
+        "instagram": "@bluetidesgalapagos",
+        "facebook": "Blue Tides Galápagos"
+      },
+      "voice_tone": "Professional, welcoming, nature-focused, adventure-oriented. Casual calls-to-action targeting international travelers."
+    },
+    "ecoventura": {
+      "company_name": "Ecoventura",
+      "positioning": "Luxury expedition yacht cruises with understated luxury and conservation commitment",
+      "fleet": [
+        "Origin",
+        "Theory",
+        "Evolve"
+      ],
+      "fleet_capacity": "10-20 passengers per vessel",
+      "affiliation": "Relais & Châteaux",
+      "itinerary_duration": "7-night standard, up to 15 days extended",
+      "specialty_departures": [
+        "Family",
+        "Photography & Birding",
+        "Culinary",
+        "Wellness",
+        "Private Charters",
+        "Solo Travel",
+        "Romance",
+        "Scuba Diving"
+      ],
+      "sustainability_messaging": "Sailing with intention, empowering local communities, operating responsibly, funding conservation",
+      "luxury_language": [
+        "Sophisticated design",
+        "World-class service",
+        "Refined accommodations",
+        "Elegant dining",
+        "All-inclusive experience",
+        "Bespoke and tailored offerings"
+      ],
+      "guide_info": "Certified, knowledgeable, bilingual professionals with ongoing weekly training"
+    },
+    "grupo_galapagos": {
+      "company_name": "Grupo Galápagos Travel Agency",
+      "contact": {
+        "phone": "+593 939 008 589",
+        "email": "daytoursgalapagos@gmail.com",
+        "whatsapp": "+593939008589",
+        "address": "Moisés Brito & Thomas de Berlanga, Puerto Ayora, Santa Cruz Island"
+      },
+      "travel_advisor": "Thalia Rosero",
+      "payment_methods": [
+        "Credit card",
+        "Bank transfer"
+      ]
+    }
+  },
+  "relationships": {
+    "same_island": {
+      "santa-cruz": [
+        "bartolome-island",
+        "north-seymour-island",
+        "isabela-island",
+        "tour-180-santa-cruz",
+        "pinzon-island",
+        "santa-fe-island",
+        "bay-tour-santa-cruz",
+        "el-chato-reserve",
+        "south-plaza-island",
+        "diving-gordon-rocks",
+        "diving-beginners",
+        "diving-north-seymour"
+      ],
+      "isabela": [
+        "los-tuneles-isabela",
+        "sierra-negra-volcano",
+        "sierra-negra-sulfur-mines",
+        "kayak-tintoreras"
+      ],
+      "san-cristobal": [
+        "360-san-cristobal",
+        "kicker-rock",
+        "el-junco-lagoon",
+        "espanola-island",
+        "lobos-island",
+        "punta-pitt",
+        "diving-kicker-rock"
+      ],
+      "floreana": [
+        "cormorant-point-floreana",
+        "floreana-island"
+      ]
+    },
+    "similar_activities": {
+      "snorkeling_focused": [
+        "tour-180-santa-cruz",
+        "cormorant-point-floreana",
+        "pinzon-island",
+        "santa-fe-island",
+        "kicker-rock",
+        "360-san-cristobal",
+        "los-tuneles-isabela"
+      ],
+      "hiking_focused": [
+        "north-seymour-island",
+        "south-plaza-island",
+        "sierra-negra-volcano",
+        "sierra-negra-sulfur-mines",
+        "espanola-island",
+        "punta-pitt",
+        "el-chato-reserve",
+        "el-junco-lagoon"
+      ],
+      "mixed_activities": [
+        "bartolome-island",
+        "isabela-island",
+        "floreana-island",
+        "bay-tour-santa-cruz",
+        "lobos-island"
+      ],
+      "kayaking": [
+        "kayak-tintoreras"
+      ],
+      "budget_friendly": [
+        "bay-tour-santa-cruz",
+        "kayak-tintoreras",
+        "sierra-negra-volcano"
+      ],
+      "diving": [
+        "diving-gordon-rocks",
+        "diving-beginners",
+        "diving-north-seymour",
+        "diving-kicker-rock"
+      ]
+    },
+    "price_range": {
+      "budget_under_100": [
+        "bay-tour-santa-cruz",
+        "kayak-tintoreras",
+        "sierra-negra-volcano"
+      ],
+      "mid_range_100_200": [
+        "sierra-negra-sulfur-mines",
+        "el-chato-reserve",
+        "santa-fe-island",
+        "pinzon-island",
+        "el-junco-lagoon",
+        "kicker-rock",
+        "lobos-island",
+        "los-tuneles-isabela",
+        "360-san-cristobal"
+      ],
+      "premium_200_plus": [
+        "bartolome-island",
+        "north-seymour-island",
+        "isabela-island",
+        "tour-180-santa-cruz",
+        "cormorant-point-floreana",
+        "floreana-island",
+        "south-plaza-island",
+        "punta-pitt",
+        "espanola-island",
+        "diving-gordon-rocks",
+        "diving-beginners",
+        "diving-north-seymour",
+        "diving-kicker-rock"
+      ]
+    },
+    "difficulty": {
+      "easy": [
+        "bay-tour-santa-cruz",
+        "kayak-tintoreras",
+        "el-chato-reserve",
+        "pinzon-island",
+        "santa-fe-island",
+        "los-tuneles-isabela",
+        "el-junco-lagoon"
+      ],
+      "moderate": [
+        "bartolome-island",
+        "north-seymour-island",
+        "isabela-island",
+        "tour-180-santa-cruz",
+        "cormorant-point-floreana",
+        "floreana-island",
+        "south-plaza-island",
+        "360-san-cristobal",
+        "kicker-rock",
+        "espanola-island",
+        "lobos-island"
+      ],
+      "hard": [
+        "sierra-negra-volcano",
+        "sierra-negra-sulfur-mines",
+        "punta-pitt"
+      ]
+    }
+  }
+}

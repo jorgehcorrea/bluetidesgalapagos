@@ -1,0 +1,690 @@
+{
+  "generated": "2026-06-19T03:24:16.736Z",
+  "total_tours": 25,
+  "images": [
+    {
+      "tour_id": "bartolome-island",
+      "main": {
+        "path": "public/images/tours/bartolome-island/main.webp",
+        "alt": "Aerial view of Bartolomé island with Pinnacle rock formation",
+        "source": "https://www.daytoursgalapagos.com/bartolome-pictures/bartolome-island-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/bartolome-island/secondary-1.webp",
+          "alt": "Volcanic landscape of Bartolomé island"
+        },
+        {
+          "path": "public/images/tours/bartolome-island/secondary-2.webp",
+          "alt": "Pinnacle viewpoint from summit"
+        },
+        {
+          "path": "public/images/tours/bartolome-island/secondary-3.webp",
+          "alt": "Iconic Pinnacle rock formation"
+        },
+        {
+          "path": "public/images/tours/bartolome-island/secondary-4.webp",
+          "alt": "Snorkeling at Sullivan Bay"
+        },
+        {
+          "path": "public/images/tours/bartolome-island/secondary-5.webp",
+          "alt": "Galápagos penguins on rocky shore"
+        }
+      ],
+      "total_count": 6
+    },
+    {
+      "tour_id": "north-seymour-island",
+      "main": {
+        "path": "public/images/tours/north-seymour-island/main.webp",
+        "alt": "Magnificent frigatebird with inflated red chest on North Seymour Island",
+        "source": "https://www.daytoursgalapagos.com/seymour-pictures/frigate-bird-galapagos-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/north-seymour-island/secondary-1.webp",
+          "alt": "Pair of blue-footed boobies"
+        },
+        {
+          "path": "public/images/tours/north-seymour-island/secondary-2.webp",
+          "alt": "Land iguana eating cactus"
+        },
+        {
+          "path": "public/images/tours/north-seymour-island/secondary-3.webp",
+          "alt": "Sea lion resting on rock"
+        },
+        {
+          "path": "public/images/tours/north-seymour-island/secondary-4.webp",
+          "alt": "Flamingo in Galápagos lagoon"
+        }
+      ],
+      "total_count": 5
+    },
+    {
+      "tour_id": "isabela-island",
+      "main": {
+        "path": "public/images/tours/isabela-island/main.webp",
+        "alt": "Galápagos penguin posing on volcanic rocks on Isabela Island",
+        "source": "https://www.daytoursgalapagos.com/isabela-pictures/pinguino-posando-sobre-rocas-4.png",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/isabela-island/secondary-1.webp",
+          "alt": "Sharks swimming in Tintoreras channel"
+        },
+        {
+          "path": "public/images/tours/isabela-island/secondary-2.webp",
+          "alt": "Sea turtle swimming underwater"
+        },
+        {
+          "path": "public/images/tours/isabela-island/secondary-3.webp",
+          "alt": "Flamingo reflected in Isabela lagoon"
+        },
+        {
+          "path": "public/images/tours/isabela-island/secondary-4.webp",
+          "alt": "Giant tortoises at Arnaldo Tupiza Breeding Center"
+        }
+      ],
+      "total_count": 5
+    },
+    {
+      "tour_id": "tour-180-santa-cruz",
+      "main": {
+        "path": "public/images/tours/tour-180-santa-cruz/main.webp",
+        "alt": "Person snorkeling next to a sea star in crystal-clear Galápagos waters",
+        "source": "https://www.daytoursgalapagos.com/tour-180-fotos/person-snorkeling-next-to-a-sea-star-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/tour-180-santa-cruz/secondary-1.webp",
+          "alt": "Shark swimming in clear Galápagos waters"
+        },
+        {
+          "path": "public/images/tours/tour-180-santa-cruz/secondary-2.webp",
+          "alt": "Sea turtle swimming near the surface"
+        },
+        {
+          "path": "public/images/tours/tour-180-santa-cruz/secondary-3.webp",
+          "alt": "Sea lion swimming on its back"
+        },
+        {
+          "path": "public/images/tours/tour-180-santa-cruz/secondary-4.webp",
+          "alt": "Daphne island seen from boat"
+        }
+      ],
+      "total_count": 5
+    },
+    {
+      "tour_id": "cormorant-point-floreana",
+      "main": {
+        "path": "public/images/tours/cormorant-point-floreana/main.webp",
+        "alt": "Flamingos at Cormorant Point lagoon on Floreana Island",
+        "source": "https://www.daytoursgalapagos.com/cormorant-point-enderby-pictures/cormorant-point-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/cormorant-point-floreana/secondary-1.webp",
+          "alt": "Starfish on sandy ocean floor"
+        },
+        {
+          "path": "public/images/tours/cormorant-point-floreana/secondary-2.webp",
+          "alt": "Sea turtle swimming at Enderby Islet"
+        },
+        {
+          "path": "public/images/tours/cormorant-point-floreana/secondary-3.webp",
+          "alt": "Flamingo in lagoon"
+        },
+        {
+          "path": "public/images/tours/cormorant-point-floreana/secondary-4.webp",
+          "alt": "Blue-footed booby on Floreana"
+        }
+      ],
+      "total_count": 5
+    },
+    {
+      "tour_id": "pinzon-island",
+      "main": {
+        "path": "public/images/tours/pinzon-island/main.webp",
+        "alt": "Whitetip reef shark at Pinzón Island",
+        "source": "https://www.daytoursgalapagos.com/pinzon-pictures/white-tip-shark-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/pinzon-island/secondary-1.webp",
+          "alt": "Snorkeling with sea lion"
+        },
+        {
+          "path": "public/images/tours/pinzon-island/secondary-2.webp",
+          "alt": "Sea turtle in Galápagos waters"
+        },
+        {
+          "path": "public/images/tours/pinzon-island/secondary-3.webp",
+          "alt": "Pinzón Island landscape"
+        }
+      ],
+      "total_count": 4
+    },
+    {
+      "tour_id": "santa-fe-island",
+      "main": {
+        "path": "public/images/tours/santa-fe-island/main.webp",
+        "alt": "Santa Fe Island landscape with turquoise waters",
+        "source": "https://www.daytoursgalapagos.com/santa-fe-pictures/santa-fe-island-galapagos-islands-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/santa-fe-island/secondary-1.webp",
+          "alt": "Sea lions resting on beach"
+        },
+        {
+          "path": "public/images/tours/santa-fe-island/secondary-2.webp",
+          "alt": "Colorful tropical fish"
+        },
+        {
+          "path": "public/images/tours/santa-fe-island/secondary-3.webp",
+          "alt": "Snorkeling with sea turtle"
+        }
+      ],
+      "total_count": 4
+    },
+    {
+      "tour_id": "floreana-island",
+      "main": {
+        "path": "public/images/tours/floreana-island/main.webp",
+        "alt": "Floreana Island coastline with volcanic landscape",
+        "source": "https://www.daytoursgalapagos.com/floreana-pictures/floreana-island-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/floreana-island/secondary-1.webp",
+          "alt": "Giant tortoise on Floreana Island"
+        },
+        {
+          "path": "public/images/tours/floreana-island/secondary-2.webp",
+          "alt": "Marine iguana on volcanic rock"
+        },
+        {
+          "path": "public/images/tours/floreana-island/secondary-3.webp",
+          "alt": "Sea lion on Floreana beach"
+        }
+      ],
+      "total_count": 4
+    },
+    {
+      "tour_id": "bay-tour-santa-cruz",
+      "main": {
+        "path": "public/images/tours/bay-tour-santa-cruz/main.webp",
+        "alt": "Santa Cruz Island bay with boats and coastal town",
+        "source": "https://www.daytoursgalapagos.com/tour-bahia-pictures/isla-santa-cruz-galapagos-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/bay-tour-santa-cruz/secondary-1.webp",
+          "alt": "Whitetip shark channel"
+        },
+        {
+          "path": "public/images/tours/bay-tour-santa-cruz/secondary-2.webp",
+          "alt": "Canal del Amor turquoise waters"
+        },
+        {
+          "path": "public/images/tours/bay-tour-santa-cruz/secondary-3.webp",
+          "alt": "Marine iguanas at Playa de los Perros"
+        }
+      ],
+      "total_count": 4
+    },
+    {
+      "tour_id": "el-chato-reserve",
+      "main": {
+        "path": "public/images/tours/el-chato-reserve/main.webp",
+        "alt": "Giant Galápagos tortoise at El Chato Reserve",
+        "source": "https://www.daytoursgalapagos.com/el-chato-pictures/el-chato-tour-santa-cruz-island-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/el-chato-reserve/secondary-1.webp",
+          "alt": "Giant tortoise eating guava"
+        },
+        {
+          "path": "public/images/tours/el-chato-reserve/secondary-2.webp",
+          "alt": "Tortoise posing for camera"
+        },
+        {
+          "path": "public/images/tours/el-chato-reserve/secondary-3.webp",
+          "alt": "Lava tunnel interior"
+        }
+      ],
+      "total_count": 4
+    },
+    {
+      "tour_id": "south-plaza-island",
+      "main": {
+        "path": "public/images/tours/south-plaza-island/main.webp",
+        "alt": "South Plaza Island with colorful vegetation and sea lions",
+        "source": "https://www.daytoursgalapagos.com/plaza-sur-pictures/plaza-sur-island-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/south-plaza-island/secondary-1.webp",
+          "alt": "Sea lion on South Plaza Island"
+        },
+        {
+          "path": "public/images/tours/south-plaza-island/secondary-2.webp",
+          "alt": "Yellow land iguanas"
+        },
+        {
+          "path": "public/images/tours/south-plaza-island/secondary-3.webp",
+          "alt": "Galápagos hybrid iguana"
+        }
+      ],
+      "total_count": 4
+    },
+    {
+      "tour_id": "los-tuneles-isabela",
+      "main": {
+        "path": "public/images/tours/los-tuneles-isabela/main.webp",
+        "alt": "Los Túneles volcanic lava formations at Isabela Island",
+        "source": "https://www.daytoursgalapagos.com/los-tuneles-pictures/los-tuneles-isabela-island-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/los-tuneles-isabela/secondary-1.webp",
+          "alt": "Roca Unión rock formation"
+        },
+        {
+          "path": "public/images/tours/los-tuneles-isabela/secondary-2.webp",
+          "alt": "Snorkeling at El Finado"
+        }
+      ],
+      "total_count": 3
+    },
+    {
+      "tour_id": "sierra-negra-volcano",
+      "main": {
+        "path": "public/images/tours/sierra-negra-volcano/main.webp",
+        "alt": "Sierra Negra volcano caldera on Isabela Island",
+        "source": "https://www.daytoursgalapagos.com/sierra-negra-pictures/sierra-negra-volcano-isabela-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [],
+      "total_count": 1
+    },
+    {
+      "tour_id": "sierra-negra-sulfur-mines",
+      "main": {
+        "path": "public/images/tours/sierra-negra-sulfur-mines/main.webp",
+        "alt": "Sulfur mines at Sierra Negra volcano on Isabela Island",
+        "source": "https://www.daytoursgalapagos.com/minas-azufre-fotos/sulfur-mines-sierra-negra-volcano-isabela-island-galapagos-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/sierra-negra-sulfur-mines/secondary-1.webp",
+          "alt": "Trail to the sulfur mines"
+        },
+        {
+          "path": "public/images/tours/sierra-negra-sulfur-mines/secondary-2.webp",
+          "alt": "Person exploring sulfur mines"
+        }
+      ],
+      "total_count": 3
+    },
+    {
+      "tour_id": "kayak-tintoreras",
+      "main": {
+        "path": "public/images/tours/kayak-tintoreras/main.webp",
+        "alt": "Kayaking near Tintoreras Islet with volcanic landscape",
+        "source": "https://www.daytoursgalapagos.com/kayak-pictures/kayak-isabela-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/kayak-tintoreras/secondary-1.webp",
+          "alt": "Kayaking with Galápagos penguins"
+        },
+        {
+          "path": "public/images/tours/kayak-tintoreras/secondary-2.webp",
+          "alt": "Kayakers with sea lion"
+        }
+      ],
+      "total_count": 3
+    },
+    {
+      "tour_id": "360-san-cristobal",
+      "main": {
+        "path": "public/images/tours/360-san-cristobal/main.webp",
+        "alt": "Aerial view of Cerro Brujo beach on San Cristóbal Island",
+        "source": "https://www.daytoursgalapagos.com/360-cristobal-pictures/cerro-brujo-aereo-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/360-san-cristobal/secondary-1.webp",
+          "alt": "Kicker Rock from the water"
+        },
+        {
+          "path": "public/images/tours/360-san-cristobal/secondary-2.webp",
+          "alt": "Hammerhead shark underwater"
+        },
+        {
+          "path": "public/images/tours/360-san-cristobal/secondary-3.webp",
+          "alt": "Bahía Sardina beach"
+        }
+      ],
+      "total_count": 4
+    },
+    {
+      "tour_id": "kicker-rock",
+      "main": {
+        "path": "public/images/tours/kicker-rock/main.webp",
+        "alt": "Kicker Rock (León Dormido) towering volcanic formation in the ocean",
+        "source": "https://www.daytoursgalapagos.com/leon-dormido-pictures/kicker-rock-cristobal-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/kicker-rock/secondary-1.webp",
+          "alt": "Snorkeling at Kicker Rock"
+        },
+        {
+          "path": "public/images/tours/kicker-rock/secondary-2.webp",
+          "alt": "Sea turtle at Kicker Rock"
+        },
+        {
+          "path": "public/images/tours/kicker-rock/secondary-3.webp",
+          "alt": "Galápagos shark"
+        },
+        {
+          "path": "public/images/tours/kicker-rock/secondary-4.webp",
+          "alt": "Hammerhead sharks"
+        }
+      ],
+      "total_count": 5
+    },
+    {
+      "tour_id": "el-junco-lagoon",
+      "main": {
+        "path": "public/images/tours/el-junco-lagoon/main.webp",
+        "alt": "El Junco volcanic lagoon surrounded by green vegetation on San Cristóbal",
+        "source": "https://www.daytoursgalapagos.com/el-junco-pictures/el-junco-lagoon-san-cristobal-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/el-junco-lagoon/secondary-1.webp",
+          "alt": "Giant tortoises at breeding center"
+        },
+        {
+          "path": "public/images/tours/el-junco-lagoon/secondary-2.webp",
+          "alt": "Puerto Chino Beach"
+        },
+        {
+          "path": "public/images/tours/el-junco-lagoon/secondary-3.webp",
+          "alt": "Sea lions at Puerto Chino"
+        }
+      ],
+      "total_count": 4
+    },
+    {
+      "tour_id": "espanola-island",
+      "main": {
+        "path": "public/images/tours/espanola-island/main.webp",
+        "alt": "Waved albatrosses on Española Island",
+        "source": "https://www.daytoursgalapagos.com/espanola-pictures/albatrosses-on-espanola-island-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/espanola-island/secondary-1.webp",
+          "alt": "Waved albatross with open wings"
+        },
+        {
+          "path": "public/images/tours/espanola-island/secondary-2.webp",
+          "alt": "Blue-footed booby on rock"
+        },
+        {
+          "path": "public/images/tours/espanola-island/secondary-3.webp",
+          "alt": "Nazca booby"
+        },
+        {
+          "path": "public/images/tours/espanola-island/secondary-4.webp",
+          "alt": "Galápagos hawk"
+        },
+        {
+          "path": "public/images/tours/espanola-island/secondary-5.webp",
+          "alt": "Red marine iguanas on rock"
+        }
+      ],
+      "total_count": 6
+    },
+    {
+      "tour_id": "lobos-island",
+      "main": {
+        "path": "public/images/tours/lobos-island/main.webp",
+        "alt": "Lobos Island coastline near San Cristóbal",
+        "source": "https://www.daytoursgalapagos.com/isla-lobos-pictures/lobos-island-san-cristobal-galapagos-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/lobos-island/secondary-1.webp",
+          "alt": "Sea lion on Lobos Island"
+        },
+        {
+          "path": "public/images/tours/lobos-island/secondary-2.webp",
+          "alt": "Blue-footed boobies on Lobos"
+        }
+      ],
+      "total_count": 3
+    },
+    {
+      "tour_id": "punta-pitt",
+      "main": {
+        "path": "public/images/tours/punta-pitt/main.webp",
+        "alt": "Punta Pitt landscape on eastern San Cristóbal Island",
+        "source": "https://www.daytoursgalapagos.com/punta-pitt-pictures/punta-pitt-san-cristobal-island-galapagos-4.jpg",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [
+        {
+          "path": "public/images/tours/punta-pitt/secondary-1.webp",
+          "alt": "Blue-footed booby at Punta Pitt"
+        },
+        {
+          "path": "public/images/tours/punta-pitt/secondary-2.webp",
+          "alt": "Red-footed booby at Punta Pitt"
+        },
+        {
+          "path": "public/images/tours/punta-pitt/secondary-3.webp",
+          "alt": "Nazca booby on a rock"
+        },
+        {
+          "path": "public/images/tours/punta-pitt/secondary-4.webp",
+          "alt": "Sea lion at Punta Pitt beach"
+        }
+      ],
+      "total_count": 5
+    },
+    {
+      "tour_id": "diving-gordon-rocks",
+      "main": {
+        "path": "public/images/tours/diving-gordon-rocks/main.webp",
+        "alt": "School of hammerhead sharks at Gordon Rocks dive site",
+        "source": "https://www.galapagosdivingdaytrips.com/imagenes/school-of-hammerhead-sharks-4.webp",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [],
+      "total_count": 1
+    },
+    {
+      "tour_id": "diving-beginners",
+      "main": {
+        "path": "public/images/tours/diving-beginners/main.webp",
+        "alt": "Beginner diver exploring Galápagos underwater world",
+        "source": "https://www.galapagosdivingdaytrips.com/imagenes/diving-for-beginners-4.webp",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [],
+      "total_count": 1
+    },
+    {
+      "tour_id": "diving-north-seymour",
+      "main": {
+        "path": "public/images/tours/diving-north-seymour/main.webp",
+        "alt": "Whitetip reef shark at North Seymour dive site",
+        "source": "https://www.galapagosdivingdaytrips.com/imagenes/whitetip-shark-4.webp",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [],
+      "total_count": 1
+    },
+    {
+      "tour_id": "diving-kicker-rock",
+      "main": {
+        "path": "public/images/tours/diving-kicker-rock/main.webp",
+        "alt": "Kicker Rock dive site from the water",
+        "source": "https://www.galapagosdivingdaytrips.com/imagenes/leon-dormido-4.webp",
+        "formats": {
+          "webp_large": "main-large.webp (1200px)",
+          "webp_medium": "main-medium.webp (800px)",
+          "webp_small": "main-small.webp (400px)",
+          "jpg_fallback": "main.jpg"
+        }
+      },
+      "secondary": [],
+      "total_count": 1
+    }
+  ]
+}

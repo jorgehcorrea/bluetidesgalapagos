@@ -1,0 +1,69 @@
+{
+  "tourId": "north-seymour-island",
+  "images": [
+    {
+      "id": "north-seymour-island-main",
+      "source_url": "https://www.daytoursgalapagos.com/seymour-pictures/frigate-bird-galapagos-4.jpg",
+      "local_path": "scraper-data/images/tours/north-seymour-island/main.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "main.jpg",
+        "webp_small": "main-small.webp (400px)",
+        "webp_full": "main.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "north-seymour-island-secondary-1",
+      "source_url": "https://www.daytoursgalapagos.com/seymour-pictures/pair-of-blue-footed-boobies-4.webp",
+      "local_path": "scraper-data/images/tours/north-seymour-island/secondary-1.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-1.jpg",
+        "webp_small": "secondary-1-small.webp (400px)",
+        "webp_full": "secondary-1.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "north-seymour-island-secondary-2",
+      "source_url": "https://www.daytoursgalapagos.com/seymour-pictures/galapagos-land-iguana-eating-cactus-4.webp",
+      "status": "failed",
+      "error": "HTTP 404 for https://www.daytoursgalapagos.com/seymour-pictures/galapagos-land-iguana-eating-cactus-4.webp"
+    },
+    {
+      "id": "north-seymour-island-secondary-3",
+      "source_url": "https://www.daytoursgalapagos.com/seymour-pictures/sea-lion-resting-on-rock-4.jpg",
+      "local_path": "scraper-data/images/tours/north-seymour-island/secondary-3.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-3.jpg",
+        "webp_small": "secondary-3-small.webp (400px)",
+        "webp_full": "secondary-3.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "north-seymour-island-secondary-4",
+      "source_url": "https://www.daytoursgalapagos.com/seymour-pictures/flamingo-galapagos-4.jpg",
+      "local_path": "scraper-data/images/tours/north-seymour-island/secondary-4.webp",
+      "status": "success",
+      "formats": {
+        "jpg_fallback": "secondary-4.jpg",
+        "webp_small": "secondary-4-small.webp (400px)",
+        "webp_full": "secondary-4.webp"
+      },
+      "original_width": 414,
+      "original_height": 250
+    },
+    {
+      "id": "north-seymour-island-secondary-5",
+      "source_url": "https://www.daytoursgalapagos.com/seymour-pictures/red-breasted-male-frigatebird-on-tree-4.webp",
+      "status": "failed",
+      "error": "HTTP 404 for https://www.daytoursgalapagos.com/seymour-pictures/red-breasted-male-frigatebird-on-tree-4.webp"
+    }
+  ]
+}

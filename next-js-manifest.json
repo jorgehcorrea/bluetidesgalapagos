@@ -1,0 +1,215 @@
+{
+  "generated": "2026-06-19T03:24:16.925Z",
+  "tour_ids": [
+    "bartolome-island",
+    "north-seymour-island",
+    "isabela-island",
+    "tour-180-santa-cruz",
+    "cormorant-point-floreana",
+    "pinzon-island",
+    "santa-fe-island",
+    "floreana-island",
+    "bay-tour-santa-cruz",
+    "el-chato-reserve",
+    "south-plaza-island",
+    "los-tuneles-isabela",
+    "sierra-negra-volcano",
+    "sierra-negra-sulfur-mines",
+    "kayak-tintoreras",
+    "360-san-cristobal",
+    "kicker-rock",
+    "el-junco-lagoon",
+    "espanola-island",
+    "lobos-island",
+    "punta-pitt",
+    "diving-gordon-rocks",
+    "diving-beginners",
+    "diving-north-seymour",
+    "diving-kicker-rock"
+  ],
+  "total_tours": 25,
+  "dynamic_routes": [
+    "/tours/bartolome-island",
+    "/tours/north-seymour-island",
+    "/tours/isabela-island",
+    "/tours/tour-180-santa-cruz",
+    "/tours/cormorant-point-floreana",
+    "/tours/pinzon-island",
+    "/tours/santa-fe-island",
+    "/tours/floreana-island",
+    "/tours/bay-tour-santa-cruz",
+    "/tours/el-chato-reserve",
+    "/tours/south-plaza-island",
+    "/tours/los-tuneles-isabela",
+    "/tours/sierra-negra-volcano",
+    "/tours/sierra-negra-sulfur-mines",
+    "/tours/kayak-tintoreras",
+    "/tours/360-san-cristobal",
+    "/tours/kicker-rock",
+    "/tours/el-junco-lagoon",
+    "/tours/espanola-island",
+    "/tours/lobos-island",
+    "/tours/punta-pitt",
+    "/tours/diving-gordon-rocks",
+    "/tours/diving-beginners",
+    "/tours/diving-north-seymour",
+    "/tours/diving-kicker-rock"
+  ],
+  "image_mappings": {
+    "bartolome-island": {
+      "main": "public/images/tours/bartolome-island/main.webp",
+      "count": 6
+    },
+    "north-seymour-island": {
+      "main": "public/images/tours/north-seymour-island/main.webp",
+      "count": 5
+    },
+    "isabela-island": {
+      "main": "public/images/tours/isabela-island/main.webp",
+      "count": 5
+    },
+    "tour-180-santa-cruz": {
+      "main": "public/images/tours/tour-180-santa-cruz/main.webp",
+      "count": 5
+    },
+    "cormorant-point-floreana": {
+      "main": "public/images/tours/cormorant-point-floreana/main.webp",
+      "count": 5
+    },
+    "pinzon-island": {
+      "main": "public/images/tours/pinzon-island/main.webp",
+      "count": 4
+    },
+    "santa-fe-island": {
+      "main": "public/images/tours/santa-fe-island/main.webp",
+      "count": 4
+    },
+    "floreana-island": {
+      "main": "public/images/tours/floreana-island/main.webp",
+      "count": 4
+    },
+    "bay-tour-santa-cruz": {
+      "main": "public/images/tours/bay-tour-santa-cruz/main.webp",
+      "count": 4
+    },
+    "el-chato-reserve": {
+      "main": "public/images/tours/el-chato-reserve/main.webp",
+      "count": 4
+    },
+    "south-plaza-island": {
+      "main": "public/images/tours/south-plaza-island/main.webp",
+      "count": 4
+    },
+    "los-tuneles-isabela": {
+      "main": "public/images/tours/los-tuneles-isabela/main.webp",
+      "count": 3
+    },
+    "sierra-negra-volcano": {
+      "main": "public/images/tours/sierra-negra-volcano/main.webp",
+      "count": 1
+    },
+    "sierra-negra-sulfur-mines": {
+      "main": "public/images/tours/sierra-negra-sulfur-mines/main.webp",
+      "count": 3
+    },
+    "kayak-tintoreras": {
+      "main": "public/images/tours/kayak-tintoreras/main.webp",
+      "count": 3
+    },
+    "360-san-cristobal": {
+      "main": "public/images/tours/360-san-cristobal/main.webp",
+      "count": 4
+    },
+    "kicker-rock": {
+      "main": "public/images/tours/kicker-rock/main.webp",
+      "count": 5
+    },
+    "el-junco-lagoon": {
+      "main": "public/images/tours/el-junco-lagoon/main.webp",
+      "count": 4
+    },
+    "espanola-island": {
+      "main": "public/images/tours/espanola-island/main.webp",
+      "count": 6
+    },
+    "lobos-island": {
+      "main": "public/images/tours/lobos-island/main.webp",
+      "count": 3
+    },
+    "punta-pitt": {
+      "main": "public/images/tours/punta-pitt/main.webp",
+      "count": 5
+    },
+    "diving-gordon-rocks": {
+      "main": "public/images/tours/diving-gordon-rocks/main.webp",
+      "count": 1
+    },
+    "diving-beginners": {
+      "main": "public/images/tours/diving-beginners/main.webp",
+      "count": 1
+    },
+    "diving-north-seymour": {
+      "main": "public/images/tours/diving-north-seymour/main.webp",
+      "count": 1
+    },
+    "diving-kicker-rock": {
+      "main": "public/images/tours/diving-kicker-rock/main.webp",
+      "count": 1
+    }
+  },
+  "islands": [
+    {
+      "id": "santa-cruz",
+      "name": "Santa Cruz Island",
+      "tour_count": 12
+    },
+    {
+      "id": "isabela",
+      "name": "Isabela Island",
+      "tour_count": 4
+    },
+    {
+      "id": "san-cristobal",
+      "name": "San Cristóbal Island",
+      "tour_count": 7
+    },
+    {
+      "id": "floreana",
+      "name": "Floreana Island",
+      "tour_count": 2
+    }
+  ],
+  "component_requirements": [
+    "TourCard - card component with main image, title, price, island, duration, difficulty",
+    "TourDetail - full page with gallery, description, highlights, inclusions, wildlife, map",
+    "TourFilter - filter by island, activity, price range, difficulty",
+    "IslandPage - island overview with hero image and tour listing",
+    "PriceCalculator - tier selection with economic/standard/superior/luxury options",
+    "ImageGallery - responsive gallery with WebP support and fallback JPG",
+    "WildlifeGrid - wildlife species grid with images",
+    "BookingCTA - WhatsApp and email booking buttons",
+    "SEOHead - dynamic meta tags per tour using seo object"
+  ],
+  "seo_metadata": {
+    "total_keywords": 97,
+    "all_meta_descriptions": true,
+    "all_canonical_urls": true,
+    "schema_types_used": [
+      "TouristAttractionVisit"
+    ]
+  },
+  "data_paths": {
+    "tours_json": "public/data/tours.json",
+    "tour_images": "public/images/tours/[tour-id]/",
+    "island_images": "public/images/islands/"
+  },
+  "integration_notes": [
+    "All tour IDs are kebab-case for URL-safe dynamic routes",
+    "Images have responsive variants: main-small.webp (400px), main-medium.webp (800px), main-large.webp (1200px)",
+    "JPG fallback available for all images",
+    "Price tiers vary by tour - some have 2 tiers, some have 5",
+    "El Chato Reserve images need manual sourcing (5 failed downloads)",
+    "Brand data includes Blue Tides contact info and Ecoventura luxury positioning",
+    "WhatsApp booking link: https://wa.me/593985305530"
+  ]
+}
